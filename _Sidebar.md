@@ -1,4 +1,4 @@
-<sup>Table of Contents</sup>
+**<sup>Table of Contents</sup>**
 
 1. [Introduction](https://github.com/unorthodox-paradox/omsi_2_man_stadtbusfamilie_heating_cooling_script/wiki/Introduction)
 1. [Features](https://github.com/unorthodox-paradox/omsi_2_man_stadtbusfamilie_heating_cooling_script/wiki/Features)
