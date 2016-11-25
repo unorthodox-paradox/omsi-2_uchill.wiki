@@ -1,8 +1,8 @@
-## Motivation
+### Motivation
 
 Upon testing the wonderful *MAN Stadtbusfamilie* add-on after its release in September 2016, I noticed that the vehicles' heating / cooling script suffered from a bug: Its driver's A/C function would cool the bus almost with the intensity of a refrigerator :stuck_out_tongue:. Since it was not the first time I was witnessing the particular bug, I decided to do myself a favor and fix it; *"this shouldn't take more than an hour"*, I thought. Little did I know that I would end up wasting roughly two months rewriting the entire damned thing, polishing and testing it over and over, until it felt good enough to me. Once that "milestone" had been achieved, I wondered whether it would be meaningful to contribute the resulting modification to the add-on's developers directly, or to just publish it for everyone to use. Eventually I chose to follow the later path, as the script is not particularly tightly coupled to the vehicles it was written for and could thus prove useful to other vehicle (modification) developers in the future.
 
-## Credits
+### Credits
 
 Thank you...
 - [M+R Software](http://m-r-software.de/), for giving us the game, scripting engine and the original version of this very script; also for the two *MAN NL/NG* sound files of theirs referenced herein<sup>[1](#footnote-1)</sup>.
@@ -10,7 +10,7 @@ Thank you...
 - [Morphi](http://www.omnibussimulator.de/forum/index.php?page=User&userID=531), for all the years of tireless contributing he has invested into the community on so many levels in general, the two of his *MB O530(G)* mod pack's sound files referenced herein<sup>[1](#footnote-1)</sup>, some ideas as well as a few lines of code that were taken / adopted from his aforementioned mod's respective script.
 - [Carl R. Nave](http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/relhum.html#c4), [Steve Scanlon](http://www.ringbell.co.uk/info/humid.htm) and [Wolfgang Kühn](http://www.decatur.de/javascript/dew/): the const-file's humidity- and dew point-related "curves" are based on output data of your respective utilities.
 
-## Features
+### Features
 
 #### Function enhancements
 
@@ -36,7 +36,7 @@ Vehicles featuring passenger air-conditioning now provide semi-automated humidit
 
 The script has received a major refactoring in an effort to increase its modularity. The documentation coverage has slightly improved as well. This is of course more of a developer aid, than a tangible end-user feature.
 
-## Disclaimers
+### Disclaimers
 
 #### Performance consideration
 
