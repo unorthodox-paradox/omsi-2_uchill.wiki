@@ -8,7 +8,7 @@ The script implements three, or for clarity's sake, one *unconditionally* and tw
 
 Depending on its controlling button's state, *F1* operates in two primary modes: *Engine-assisted* (button in "OFF" state) or *A/C-based* (button in "ON" state). The former employs a mixture of cool and engine-heated air, while the later supplies air whose temperature is regulated by the roof-mounted A/C unit (in vehicles not having one, the availability of a smaller, driver-dedicated imaginary one is assumed).
 
-*F2* has no operational mode, in the sense that it is unconditionally A/C-based.
+*F2* has no such operational mode, as it is always backed by the exterior A/C unit.
 
 #### Output temperature - *F1*
 
