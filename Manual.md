@@ -27,28 +27,14 @@ Function or attribute | Name | Attribute of
 *A2* | Temperature | *F1*
 *A3* | Fan speed | *F1*
 *A4* | Air circulation mode | *F1*, *F2*
-*F1* | Driver's A/C | *F3*<sup>[2](#function-table-remark-2)</sup>
-*F2*<sup>[2](#function-table-remark-2)</sup> | Passengers' A/C | *F3*<sup>[2](#function-table-remark-2)</sup>
-*F3* | Humidity management | *F5*
-*F4* | Auxiliary heating | *F5*
-*F5* | Cabin heaters | *F1*, *F2*<sup>[2](#function-table-remark-2)</sup>
+*F1* | [Driver's A/C](./Driver's-and-passengers'-A-C) | *F3*<sup>[2](#function-table-remark-2)</sup>
+*F2*<sup>[2](#function-table-remark-2)</sup> | [Passengers' A/C](./Driver's-and-passengers'-A-C) | *F3*<sup>[2](#function-table-remark-2)</sup>
+*F3* | [Humidity management](./Humidity-management) | *F5*
+*F4* | [Auxiliary heating](./Auxiliary-heating | *F5*
+*F5* | [Cabin heaters](./Cabin-heaters) | *F1*, *F2*<sup>[2](#function-table-remark-2)</sup>
 
 <sub><a name="function-table-remark-1">1</a>: Not implemented - does nothing.</sub><br/>
 <sub><a name="function-table-remark-2">2</a>: Only in vehicles having a roof-mounted A/C unit.</sub>
-
-##### [Driver's and passengers' A/C](./Driver's-and-passengers'-A-C)
-
-##### Humidity management
-
-TBD
-
-##### Auxiliary heating
-
-TBD
-
-##### Cabin heaters
-
-TBD
 
 #### Passive functions
 
