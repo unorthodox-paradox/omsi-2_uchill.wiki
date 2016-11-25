@@ -29,7 +29,7 @@ You might run into issues if some of your targeted vehicle's scripts *are themse
 To get the sounds to work, you will have to couple the sound hooks (covered in $TBD) with the desired sound files, via the vehicle's sound configuration file.
 
 Below you will find a (simplistic) *sample* `sound_NL263_15.cfg` excerpt (i.e., it targets the *15-meter* version of the bus *specifically*). To use it, you need to copy the following files to `<OMSI>\Vehicles\MAN_NL_NG_263\Sound\misc\Klima`:
-* `AC.wav`, `aircon.wav`, included in [Morphi](http://www.omnibussimulator.de/forum/index.php?page=User&userID=531)'s [Citaro](http://www.omnibussimulator.de/forum/index.php?page=Thread&threadID=27848) mod pack (version tested: 4.3)
+* `AC.wav`, `aircon.wav`, included in [Morphi](http://www.omnibussimulator.de/forum/index.php?page=User&userID=531)'s [Citaro](http://www.omnibussimulator.de/forum/index.php?page=Thread&threadID=27848) mod pack (version 4.3 referenced)
 * `<OMSI>\Vehicles\MAN_NL_NG_263\Sound\misc\Umluftheizung.wav`
 * `<OMSI>\Vehicles\MAN_NL_NG\Sound\klimator_100.wav`
 
