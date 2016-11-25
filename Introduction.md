@@ -1,15 +1,16 @@
-### Motivation
+## Motivation
 
 Upon testing the wonderful *MAN Stadtbusfamilie* add-on after its release in September 2016, I noticed that the vehicles' heating / cooling script suffered from a bug: Its driver's A/C function would cool the bus almost with the intensity of a refrigerator :stuck_out_tongue:. Since it was not the first time I was witnessing the particular bug, I decided to do myself a favor and fix it; *"this shouldn't take more than an hour"*, I thought. Little did I know that I would end up wasting roughly two months rewriting the entire damned thing, polishing and testing it over and over, until it felt good enough to me. Once that "milestone" had been achieved, I wondered whether it would be meaningful to contribute the resulting modification to the add-on's developers directly, or to just publish it for everyone to use. Eventually I chose to follow the later path, as the script is not particularly tightly coupled to the vehicles it was written for and could thus prove useful to other vehicle (modification) developers in the future.
 
-### Credits
+## Credits
 
 Thank you...
 - [M+R Software](http://m-r-software.de/), for giving us the game, scripting engine and the original version of this very script; also for the two *MAN NL/NG* sound files of theirs referenced herein<sup>[1](#footnote-1)</sup>.
 - [Chrizzly92](http://www.omnibussimulator.de/forum/index.php?page=User&userID=15380) and everyone having contributed to the [MAN Stadtbusfamilie](http://man-stadtbus.de) add-on, for the awesome buses in general and the derived version of the script in particular.
 - [Morphi](http://www.omnibussimulator.de/forum/index.php?page=User&userID=531), for all the years of tireless contributing he has invested into the community on so many levels in general, the two of his *MB O530(G)* mod pack's sound files referenced herein<sup>[1](#footnote-1)</sup>, some ideas as well as a few lines of code I took / adopted from his aforementioned mod's respective script.
+- [Carl R. Nave](http://hyperphysics.phy-astr.gsu.edu/hbase/Kinetic/relhum.html#c4), [Steve Scanlon](http://www.ringbell.co.uk/info/humid.htm) and [Wolfgang Kühn](http://www.decatur.de/javascript/dew/): the const-file's humidity- and dew point-related "curves" are based on output data of your respective utilities.
 
-### Features
+## Features
 
 #### Function enhancements
 
@@ -39,7 +40,7 @@ The script has received a major refactoring in an effort to increase its modular
 
 This is a somewhat "performance-intensive" script, partially due to its complexity, but most importantly because of the extensive floating point arithmetic it performs. Therefore, if you decide to use it, you should expect experiencing a *mild* performance degradation (< 5 FPS). As this greatly depends on your hardware and environment (and formal benchmarking is hard, if not outright impossible in OMSI) I cannot be more specific.
 
-### Disclaimer
+## Disclaimer
 
 I am neither a physicist, nor someone knowledgeable on the field of heating / cooling systems; in fact I am not even particularly bright at science / math in general (but even if I were, OMSI's not-so-great math support would still get in the way). The script is consequently based on common sense and empirical evidence at large, rather than backed by "hard" science. If you came here in search of something even remotely scientifically accurate, I must disappoint you—you visited the wrong HTTP resource.
 
