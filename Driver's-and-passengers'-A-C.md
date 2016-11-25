@@ -1,16 +1,14 @@
-### Driver's and passengers' A/C
-
 The script implements three, or for clarity's sake, one *unconditionally* and two *conditionally* A/C-based functions. Two of them, the *driver's* and *passengers' A/C* (labeled *F1*, *F2* respectively in the [function overview](./Manual#overview)), have much in common, and will therefore be discussed jointly in this section. As already hinted, the *A/C* component of the functions' names is not to be interpreted as the function necessarily being dependent on / using an actual A/C unit at all times.
 
 *F1*, as suggested by its name, is responsible for heating and cooling the driver's compartment, and that alone. Consequently, its contribution to the overall cabin temperature (the script does not attempt to measure the temperature in the driver's area separately) is almost negligibly small. *F2* is responsible for heating and cooling the main cabin area that the passengers occupy, and is only usable in vehicles featuring a roof-mounted A/C unit.
 
-#### Operational mode
+### Operational mode
 
 Depending on its controlling button's state, *F1* operates in two primary modes: *Engine-assisted* (button in "OFF" state) or *A/C-based* (button in "ON" state). The former employs a mixture of cool and engine-heated air, while the later supplies air whose temperature is regulated by the roof-mounted A/C unit (in vehicles not having one, the availability of a smaller, driver-dedicated imaginary one is assumed).
 
 *F2* has no such operational mode, as it is always backed by the exterior A/C unit.
 
-#### Output temperature - *F1*
+### Output temperature - *F1*
 
 In *engine-assisted* mode, the temperature of the function's air output lies in the interval [t<sub>cool</sub>, t<sub>engine\*</sub>], depending directly on *A2*'s setting. The value of the "cool" lower bound is either equal to that of the environment, when *A4* is in *fresh air* (button in "OFF" state) mode, or that of the cabin, when *A4* is in *air recirculation* (button in "ON" state) mode. The starred upper bound implies that, regardless of the engine's temperature, the output temperature never rises above safety limits.
 
@@ -18,13 +16,13 @@ In *A/C-assisted* mode, the output temperature's interval is [t<sub>A/C-min</sub
 
 For details on how the output temperature is determined, refer to the [script's](../../blob/master/Vehicles/MAN_NL_NG_263/Script/heizung_up.osc) `calculate_driver_ac_temps` macro.
 
-#### Output temperature - *F2*
+### Output temperature - *F2*
 
 *F2*'s output temperature depends on the same factors as *F1*'s output temperature in *A/C-assisted* mode, except for *A2*, the setting of which does not affect it. Specifically, depending on the context—heating or cooling—, the output temperature is based on a predefined constant "baseline", i.e., a specific *ideal* heating / cooling temperature, rather than *A2*'s setting.
 
 For details on how the output temperature is determined, refer to the [script's](../../blob/master/Vehicles/MAN_NL_NG_263/Script/heizung_up.osc) `calculate_passenger_ac_temps` macro.
 
-#### Output volume - *F1*
+### Output volume - *F1*
 
 The volume of *F1*'s air output generally depends on *A3*'s setting. In *engine-assisted* mode, when *A4* is in *fresh air* mode, the output volume additionally depends on the vehicle's velocity; in all other cases it is velocity-independent. Furthermore, in *engine-assisted* mode the maximum achievable output volume is the same regardless of *A4*, while in *A/C-based* mode the maximum achievable output volume is considerably smaller when *A4* is in *air recirculation* mode than it is in *fresh air* mode.
 
@@ -36,19 +34,19 @@ For details on how the output volume is determined, refer to the [script's](../.
 
 For details on how the output volume is determined, refer to the [script's](../../blob/master/Vehicles/MAN_NL_NG_263/Script/heizung_up.osc) `calculate_passenger_ac_air_exchange_volumes` macro.
 
-#### Output humidity volume - *F1*
+### Output humidity volume - *F1*
 
 The humidity of *F1*'s air output, that is, the volume of water vapor "contained in" the air admitted into the vehicle's interior by the function (obviously) depends on the environmental humidity. It additionally varies based on the operational mode and *A4*'s setting as follows: In *engine-assisted* mode and with *A4* being in *fresh air* mode, the output's humidity is equal to the environmental humidity; in all other cases it is a mere fraction thereof.
 
 For details on how the output humidity volume is determined, refer to the [script's](../../blob/master/Vehicles/MAN_NL_NG_263/Script/heizung_up.osc) `calculate_driver_ac_air_exchange_volumes` macro.
 
-#### Output humidity volume - *F2*
+### Output humidity volume - *F2*
 
 *F2*'s output humidity volume depends on the same factors as *F1*'s output humidity volume in *A/C-assisted* mode.
 
 For details on how the output humidity volume is determined, refer to the [script's](../../blob/master/Vehicles/MAN_NL_NG_263/Script/heizung_up.osc) `calculate_passenger_ac_air_exchange_volumes` macro.
 
-#### Overall function effectiveness
+### Overall function effectiveness
 
 In general, a heating / cooling function's effectiveness depends both on its output temperature and its output volume. Taking both factors into account, the information of the previous sections can be condensed as follows:
 - *F2* is (much) more effective than *F1*.
@@ -58,13 +56,13 @@ In general, a heating / cooling function's effectiveness depends both on its out
 
 Note that the above statements are oversimplifications and do not hold for every single (corner) case there is; the sole resource that can serve as a definitive source of information is the script itself.
 
-#### Economy profile
+### Economy profile
 
 Both functions (*F1* only when in *A/C-based* mode) feature a secondary operational mode—let's refer to it as a *profile* to avoid confusion—which, when in effect, causes the A/C unit to use *environmental* air as its heating or cooling agent, greatly enhancing its performance (and reducing its energy consumption—but that is subject to the engine and/or electrics scripts, thus falling outside of this modification's scope) as a consequence. This profile, also known as *free heating / cooling* in the real world, gets automatically applied when *A4* is in *fresh air* mode and either a) in a *heating* context, the environment happens (for whatever reason) to already be considerably *warmer* than the cabin, or b) in a *cooling* context, the environment is considerably *cooler* than the cabin. Once the aforementioned preconditions no longer hold, the function reverts to normal A/C-based operation.
 
 Refer to the [script's](../../blob/master/Vehicles/MAN_NL_NG_263/Script/heizung_up.osc) `ac_eco_mode_available` macro for further information.
 
-#### Sounds
+### Sounds
 
 Use of the two functions can trigger playback of up to (save for button sounds) five different sounds: two per function (one being fan- and A/C-emitted) plus one allocated to (if present) the exterior A/C unit.
 
@@ -72,18 +70,18 @@ The volume of the fan-related ones among the sounds is affected by the correspon
 
 For further information, refer to the [script's](../../blob/master/Vehicles/MAN_NL_NG_263/Script/heizung_up.osc) `actualize_(driver|passenger|ext)_ac_sound` macros.
 
-#### Inertia
+### Inertia
 
 TBD
 
-#### Cabin heater coupling
+### Cabin heater coupling
 
 TBD
 
-#### Idle states
+### Idle states
 
 TBD
 
-#### Reference of variables and constants
+### Reference of variables and constants
 
 TBD
