@@ -28,7 +28,7 @@ The volume of *F1*'s air output generally depends on *A3*'s setting. In *engine-
 
 For details on how the output volume is determined, refer to the [script's](../../blob/master/Vehicles/MAN_NL_NG_263/Script/heizung_up.osc) `calculate_driver_ac_air_exchange_volumes` macro.
 
-#### Output volume - *F2*
+### Output volume - *F2*
 
 *F2*'s output volume depends on the same factors as *F1*'s output volume in *A/C-assisted* mode, except for *A3*, the setting of which does not affect it.
 
