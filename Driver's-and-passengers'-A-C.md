@@ -1,6 +1,6 @@
 ### Driver's and passengers' A/C
 
-The script implements three, or for clarity's sake, one *unconditionally* and two *conditionally* A/C-based functions. Two of them, the *driver's* and *passengers' A/C* (labeled *F1*, *F2* respectively in the given in the [function overview](./Manual#overview)), have much in common, and will therefore be discussed jointly in this section. As already hinted, the *A/C* component of the functions' names is not to be interpreted as the function necessarily being dependent on / using an actual A/C unit at all times.
+The script implements three, or for clarity's sake, one *unconditionally* and two *conditionally* A/C-based functions. Two of them, the *driver's* and *passengers' A/C* (labeled *F1*, *F2* respectively in the [function overview](./Manual#overview)), have much in common, and will therefore be discussed jointly in this section. As already hinted, the *A/C* component of the functions' names is not to be interpreted as the function necessarily being dependent on / using an actual A/C unit at all times.
 
 *F1*, as suggested by its name, is responsible for heating and cooling the driver's compartment, and that alone. Consequently, its contribution to the overall cabin temperature (the script does not attempt to measure the temperature in the driver's area separately) is almost negligibly small. *F2* is responsible for heating and cooling the main cabin area that the passengers occupy, and is only usable in vehicles featuring a roof-mounted A/C unit.
 
