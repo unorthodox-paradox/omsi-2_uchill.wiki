@@ -36,29 +36,33 @@ Function or attribute | Name | Attribute of
 <sub><a name="function-table-remark-1">1</a>: Not implemented - does nothing.</sub><br/>
 <sub><a name="function-table-remark-2">2</a>: Only in vehicles having a roof-mounted A/C unit.</sub>
 
-#### [Driver's and passengers' A/C](./Driver's-and-passengers'-A-C)
+##### [Driver's and passengers' A/C](./Driver's-and-passengers'-A-C)
 
-#### Humidity management
-
-TBD
-
-#### Auxiliary heating
+##### Humidity management
 
 TBD
 
-#### Cabin heaters
+##### Auxiliary heating
 
 TBD
 
-### Passive functions
+##### Cabin heaters
 
 TBD
 
-#### Greenhouse effect
+#### Passive functions
 
 TBD
 
-#### Window misting effect
+##### Greenhouse effect
+
+TBD
+
+#### Miscellaneous functionality
+
+TBD
+
+##### Window misting effect
 
 TBD
 
