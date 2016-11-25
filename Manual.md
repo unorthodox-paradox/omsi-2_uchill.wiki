@@ -30,7 +30,7 @@ Function or attribute | Name | Attribute of
 *F1* | [Driver's A/C](./Driver's-and-passengers'-A-C) | *F3*<sup>[2](#function-table-remark-2)</sup>
 *F2*<sup>[2](#function-table-remark-2)</sup> | [Passengers' A/C](./Driver's-and-passengers'-A-C) | *F3*<sup>[2](#function-table-remark-2)</sup>
 *F3* | [Humidity management](./Humidity-management) | *F5*
-*F4* | [Auxiliary heating](./Auxiliary-heating | *F5*
+*F4* | [Auxiliary heating](./Auxiliary-heating) | *F5*
 *F5* | [Cabin heaters](./Cabin-heaters) | *F1*, *F2*<sup>[2](#function-table-remark-2)</sup>
 
 <sub><a name="function-table-remark-1">1</a>: Not implemented - does nothing.</sub><br/>
