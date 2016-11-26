@@ -2,6 +2,8 @@ This chapter provides details on the functionality offered by the script, as wel
 
 It should be noted that, while effort has been put into making the discussion of each topic reasonably comprehensive, the script and its accompanying files remain the sole definitive source of information at all times. Formulated otherwise, this page and its linked ones are *not* destined to cover every detail and corner case there is, simply because, if this were the case, the resulting documentation would be harder to decipher than the script itself.
 
+Terminology note: The recurring phrase *"(when) in a heating / cooling / dehumidification / humidification context..."* is to be interpreted as *"in a situation where a heating / cooling / dehumidification / humidification effect is desired (more than anything else, i.e., being the user's first priority), then..."*.
+
 ### Functions
 
 From a high-level perspective, the script implements various heating and cooling aspects of the vehicle. Each such aspect—which will be referred to as a *heating / cooling / humidity function* (or just *function*) henceforth—affects the vehicle's temperature and/or humidity in a specific way; specifically, it contributes energy (positively- or negatively-signed "heat") and/or humidity at a particular rate. Thus, the overall temperature and humidity difference per frame is simply the summation of the "amounts of heat / moisture" supplied by all functions. The sign of the resulting sum, positive or negative, is what determines whether a heating or a cooling effect, respectively, is observed.
