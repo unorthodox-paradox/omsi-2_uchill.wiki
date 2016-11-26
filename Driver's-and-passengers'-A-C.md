@@ -1,10 +1,12 @@
 ### Definitions
 
-- *F1*, *A1*, ... : Function and attribute labels, as per the [overview](./Manual#overview)
-- *EM* : *Engine-assisted mode*, an *operational mode* (see below) of F1.
-- *AM* : *A/C-based mode*, another operational mode of F1.
-- *FM* : *Fresh air mode*, a *setting* of A4.
-- *RM* : *Air recirculation mode*, another setting of A4.
+Abbreviation | Meaning
+------------ | ----------
+*FX*, *AX*, ... | Function and attribute labels, as per the [overview](./Manual#overview).
+*EM* | *Engine-assisted mode*, an *operational mode* (see next section below) of F1.
+*AM* | *A/C-based mode*, another operational mode of F1.
+*FM* | *Fresh air mode*, a *setting* of A4.
+*RM* | *Air recirculation mode*, another setting of A4.
 
 ### Introduction
 
@@ -56,26 +58,60 @@ In general, a heating / cooling function's effectiveness depends both on its out
 
 ### Economy profile
 
-Both functions (F1 only when in AM mode) feature a secondary operational mode—let's refer to it as a *profile* to avoid confusion—which, when in effect, causes the A/C unit to use *environmental* air as its heating or cooling agent, greatly enhancing its performance (and, at least in the real world, reducing its energy consumption—but that is subject to the engine and/or electrics scripts, thus falling outside of this modification's scope) as a consequence. This profile, also known as *free heating / cooling*, gets automatically applied when A4 is set to FM and either a) in a *heating* context, the environment happens (for whatever reason) to already be considerably *warmer* than the cabin, or b) in a *cooling* context, the environment is considerably *cooler* than the cabin. Once the aforementioned preconditions no longer hold, the function reverts to normal A/C-based operation.
+Both functions (F1 only when in AM mode) feature a secondary operational mode—let's refer to it as a *profile* to avoid confusion—which, when in effect, causes the A/C unit to use *environmental* air as its heating or cooling agent, greatly enhancing its performance (and, at least in the real world, reducing its energy consumption—but that is subject to the engine and/or electrics scripts, thus falling outside of this modification's scope) as a consequence. This economy-like profile, also known as *free heating / cooling*, gets automatically applied when A4 is set to FM and either a) in a *heating* context, the environment happens (for whatever reason) to already be considerably *warmer* than the cabin, or b) in a *cooling* context, the environment is considerably *cooler* than the cabin. Once the aforementioned preconditions no longer hold, the function reverts to normal A/C-based operation.
+
+### Maintenance profile
+
+When (idle)[#idle-states], both functions (F1 only while in AM) in most cases revert to a *maintenance-like* state, wherein their fan speeds—thus also their output volumes—are reduced, A4 is implicitly set to RM (regardless of its actual setting) and the output temperature is automatically adjusted to that of the cabin. For the duration of this profile's enforcement, the A/C unit remains in a disabled, "stand-by" state, and A4's indicator blinks.
 
 ### Sounds
 
 Use of the two functions can trigger playback of up to (save for button sounds) five different sounds: two per function (one being fan- and one A/C-emitted) plus one allocated to (if present) the exterior A/C unit.
 
-The volume of the fan-related ones among the sounds is affected by the corresponding function's output volume as well as the power supply (engine and battery state). The interior A/C sounds' volume is too affected by the function's output volume and power supply, as well as use of the economy profile—when the later is active, this group of sounds gets disabled—and use of *[F3](./Humidity-management)* (not covered on this page). Lastly, the exterior A/C sounds' volume depends on power supply and generally on which ones of all three A/C-based functions—F1, F2 and F3, weighted differently—are in use; in other words, its volume gets maximized when all functions are active.
+The volume of the fan-related ones among the sounds is affected by the corresponding function's output volume as well as the power supply (engine and battery state). The interior A/C sounds' volume is too affected by the function's output volume and power supply, as well as use of the economy and maintenance profiles—when either of the later is active, this group of sounds gets disabled—and use of *[F3](./Humidity-management)*. Lastly, the exterior A/C sounds' volume depends on power supply and generally on which ones of all three A/C-based functions—F1, F2 and F3, weighted differently—are in use; in other words, its volume gets maximized when all functions are active.
 
 ### Inertia
 
-TBD
+From the instant either of the functions gets triggered (as a result of e.g. their controller being pushed or, in the case of F1, A2 being adjusted), several factors affect the overall delay, i.e., the time that must elapse, before they can begin actually contributing to the cabin's temperature (and its humidity, as a side effect) in the desired way; the primary among these factors are:
+- A random propagation delay (F1 in AM) for the A/C unit to even acknowledge its (hypothetical) activation signal.
+- Unless eco mode applies (F1 in AM), the environmental temperature's departure from the (targeted) output temperature of each function.
+- The time required for the A/C unit's heating / cooling circuit (F1 in AM) to reach a temperature that is "close enough" to the (targeted) output temperature of each function, so that its output can be perceived as "comfortable" by humans. In a heating context, for instance, if it is freezing cold outside, the A/C unit would not admit any air into the cabin until it is capable of heating it up to well above the freezing point.
+- Lastly, the time needed by the fans to achieve the desired rotation speed.
+
+The aforementioned "signal propagation" and fan speed adjustment factors apply to the corresponding function deactivation delays as well.
 
 ### Cabin heater coupling
 
-TBD
+As already mentioned in the [overview](./Manual#overview), [F5](./Cabin-heaters)* acts as an attribute of F1 and F2. Specifically, the former *prevents* the later (only applying to F1 when in AM) from outputting any air whatsoever if either of the following holds:
+- When, in a *heating* context, the (targeted) output temperature of F1 and/or F2 is *significantly lower* than that achieved by F5; that is, when the A/C unit is unable to "compete" with the engine-assisted F5 and the air output of the functions it backs would, as a consequence, hinder rather than reinforce F5.
+- When in a *heating* context that is "perceived" by F1 and F2 as being a *cooling* context, F5 has not yet fully cooled down and/or its controller is on the "ON" state. Wait—what? Yep, I know, this is somewhat confusing, so here is an example: Assume that you are heating up the vehicle via a combination of F1 and/or F2 *and* F5. Once the *maximum heating* cabin temperature is reached (which, by default, is equal for all functions), deactivation of all three gets triggered. F5, however, having a much higher heat and air volume [inertia](./Cabin-heaters#inertia) than the rest of them, will continue emitting considerable amounts of heat for some time following its deactivation event. When the environment is mildly cold to neutral, this "post-deactivation radiation" effect of F5 can cause the cabin's temperature to ascend well above F1's and/or F2's *minimum cooling* cabin temperature. This restriction will at that point prevent the later from being automatically re-initiated *as if* a *cooling* context were in effect, until F5 has completely cooled down *and* has manually been disabled, preventing a wasting of energy.
 
 ### Idle states
 
+Occasionally you will witness either function's controller's LED being in a *blinking* state, which generally indicates that the function (F1 only when in AM) is *inactive* (or at least is in the process of being (de-)activated). The following table describes some such states that you are most likely to encounter:
+
+Deactivation cause | What happens
+------------------ | ------------
+The environment is severely *cold* or *hot* and the A/C unit has been deactivated to prevent damage. | [Maintenance profile](#maintenance-profile)
+The cabin temperature has exceeded the function's *maximum heating*, or has dropped below its *minimum* cooling limit, in a *heating* or *cooling* context, respectively. | Maintenance profile
+Power supply is insufficient - engine is off. | Maintenance profile
+Power supply is insufficient - master electrics switch is off or battery is depleted. | General shut down
+The heating / cooling circuit is still in the process of heating up / cooling down and its current output temperature is still, respectively, below or above the comfort limit (see also: [Inertia](#inertia)). | The A/C unit is active and its exterior sounds are audible, while the output volume of the functions affected, as well as their interior sounds—both fan- and A/C-emitted—are zeroed.
+The A/C unit is in some other start-up or shut-down state. | Maintenance profile.
+F5 prevents the functions from starting (see also: [Cabin heater coupling](#cabin-heater-coupling)). | Maintenance profile
+
+### Reference
+
 TBD
 
-### Reference of variables and constants
+#### Variables of potential interest
+
+TBD
+
+#### Constants of potential interest
+
+TBD
+
+#### Macros
 
 TBD
