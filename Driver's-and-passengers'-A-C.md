@@ -100,11 +100,15 @@ The heating / cooling circuit is still in the process of heating up / cooling do
 The A/C unit is in some other start-up or shut-down state. | Maintenance profile
 F5 prevents the functions from starting (see also: [Cabin heater coupling](#cabin-heater-coupling)). | Maintenance profile
 
+***
+
 ### Reference
+
+This last section quickly addresses some of the customization facilities pertaining to the particular two functions.
 
 #### Variables of potential interest
 
-Note: Reassigning any of those from your own scripts will probably cause my script to break, unless you know what you are doing.
+Here are some variables that may be of some value to other scripts of yours. Note that reassigning any of them externally will likely cause my script to break, unless you know what you are doing.
 
 Variable | Purpose | Unit | Values
 -------- | ------- | ---- | ------
@@ -126,7 +130,7 @@ Variable | Purpose | Unit | Values
 
 #### Constants of potential interest
 
-The following are among the most significant—many more exist:
+The following constants are among those affecting the two functions the most; many more are available.
 
 Constant | Purpose | Unit | Values
 -------- | ------- | ---- | ------
@@ -135,14 +139,16 @@ Constant | Purpose | Unit | Values
 `driver_ac_min_max_selectable_t_interval` | A2's minimum - maximum temperature setting interval | °C | > 0
 `ac_cooling_cabin_t_min` | No cooling will take place by F1 (in AM) / F2 if the cabin is *cooler* than that | °C | 
 `ac_cooling_output_t_min` | Minimum output temperature the A/C unit can attain | °C |
-`ac_cooling_loss_per_degree` | Efficiency drop of the A/C unit per degree of F1 (in AM) / F2 target output temperature's departure from current environment (A4 in FM) or cabin (A4 in RM) temperature in a *cooling* context | | (0, 1)
+`ac_cooling_loss_per_degree` | Efficiency drop of the A/C unit per degree of F1's (in AM) / F2's target output temperature's departure from current environment (A4 in FM) or cabin (A4 in RM) temperature in a *cooling* context | | (0, 1)
 `ac_heating_cabin_t_max` | No heating will take place by F1 (in AM) / F2 if the cabin is *warmer* than that | °C |
 `ac_heating_output_t_max` | Maximum output temperature the A/C unit can attain | °C |
-`ac_heating_loss_per_degree` | Efficiency drop of the A/C unit per degree of F1 (in AM) / F2 target output temperature's departure from current environment (A4 in FM) or cabin (A4 in RM) temperature in a *heating* context | |
+`ac_heating_loss_per_degree` | Efficiency drop of the A/C unit per degree of F1's (in AM) / F2's target output temperature's departure from current environment (A4 in FM) or cabin (A4 in RM) temperature in a *heating* context | |
 `(driver|passenger)_ac_effectiveness` | Multiplied by<br/>`cabinair_A_(driver|passenger)_ac`<br/>to artificially decrease (when < 1) or increase (when > 1) F1's / F2's effectiveness, without affecting corresponding output temperatures | | > 0
 `number_of_passenger_ac_units` | Same as `(driver|passenger)_ac_effectiveness` | | integer > 0
 
 #### Macros
+
+Whether you have found yourself in a situation where none of the exposed constants enable you to adapt the script's functionality sufficiently to your requirements, and are thus forced to modify the script itself, or just seek further information, consider visiting the macros enumerated below as a first step:
 
 Macro | Purpose
 ----- | -------
