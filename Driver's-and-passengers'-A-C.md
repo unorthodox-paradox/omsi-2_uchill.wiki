@@ -106,7 +106,7 @@ This last section quickly goes over some of the customization facilities provide
 
 #### Variables of potential interest
 
-The following variables may be of some value to other scripts of yours. Note that reassigning any of them externally will likely cause my script to break, unless you know what you are doing.
+The following variables might be of some value to other scripts. Note that reassigning any of them externally will likely cause this script to break, unless you know what you are doing.
 
 Variable | Purpose | Unit | Values
 -------- | ------- | ---- | ------
