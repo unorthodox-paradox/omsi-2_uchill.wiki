@@ -97,16 +97,46 @@ The cabin temperature has exceeded the function's *maximum heating*, or has drop
 Power supply is insufficient - engine is off. | Maintenance profile
 Power supply is insufficient - master electrics switch is off or battery is depleted. | General shut down
 The heating / cooling circuit is still in the process of heating up / cooling down and its current output temperature is still, respectively, below or above the comfort limit (see also: [Inertia](#inertia)). | The A/C unit is active and its exterior sounds are audible, while the output volume of the functions affected, as well as their interior sounds—both fan- and A/C-emitted—are zeroed.
-The A/C unit is in some other start-up or shut-down state. | Maintenance profile.
+The A/C unit is in some other start-up or shut-down state. | Maintenance profile
 F5 prevents the functions from starting (see also: [Cabin heater coupling](#cabin-heater-coupling)). | Maintenance profile
 
 ### Reference
 
-TBD
-
 #### Variables of potential interest
 
-TBD
+Note: Reassigning any of those from your own scripts will generally cause my script to break, unless you really know what you are doing.
+
+Variable | Purpose | Unit of measurement | Value interval
+-------- | ------- | ------------------- | --------------
+`driver_ac_t_target` | | °C |
+`passenger_ac_t_target` | | °C |
+`driver_ac_t` | | °C |
+`passenger_ac_t` | | °C |
+`cabinair_Vrate_driver_ac_target` | | m<sup>3</sup>s<sup>-1</sup> |
+`cabinair_Vrate_passenger_ac_target` | | m<sup>3</sup>s<sup>-1</sup> |
+`cabinair_Vrate_driver_ac` | | m<sup>3</sup>s<sup>-1</sup> |
+`cabinair_Vrate_passenger_ac` | | m<sup>3</sup>s<sup>-1</sup> |
+`cabinair_Vrate_driver_ac_humidity` | | m<sup>3</sup>s<sup>-1</sup> |
+`cabinair_Vrate_passenger_ac_humidity` | | m<sup>3</sup>s<sup>-1</sup> |
+`cabinair_Qrate_driver_ac` | |  |
+`cabinair_Qrate_passenger_ac` | | |
+`driver_ac_start_stop_delay` | | |
+`passenger_ac_start_stop_delay` | | |
+`driver_ac_running` | | |
+`passenger_ac_running` | | |
+`driver_ac_running_target` | | |
+`passenger_ac_running_target` | | |
+`driver_ac_fan_sound_vol` | | |
+`passenger_ac_fan_sound_vol` | | |
+`driver_ac_fan_sound_vol_target` | | |
+`passenger_ac_fan_sound_vol_target` | | |
+`driver_ac_int_sound_vol` | | |
+`passenger_ac_int_sound_vol` | | |
+`driver_ac_int_sound_vol_target` | | |
+`passenger_ac_int_sound_vol_target` | | |
+`ac_ext_sound_vol` | | |
+`ac_ext_sound_vol_target` | | |
+
 
 #### Constants of potential interest
 
