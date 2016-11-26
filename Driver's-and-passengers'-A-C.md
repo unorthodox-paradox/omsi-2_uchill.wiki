@@ -1,8 +1,8 @@
 ### Definitions
 
 Abbreviation | Meaning
------------- | ----------
-*FX*, *AX*, ... | Function and attribute labels, as per the [overview](./Manual#overview).
+------------ | -------
+*FX*, *AX*| Function and attribute labels, as per the [overview](./Manual#overview).
 *EM* | *Engine-assisted mode*, an *operational mode* (see next section below) of F1.
 *AM* | *A/C-based mode*, another operational mode of F1.
 *FM* | *Fresh air mode*, a *setting* of A4.
@@ -104,30 +104,47 @@ F5 prevents the functions from starting (see also: [Cabin heater coupling](#cabi
 
 #### Variables of potential interest
 
-Note: Reassigning any of those from your own scripts will generally cause my script to break, unless you really know what you are doing.
+Note: Reassigning any of those from your own scripts will probably cause my script to break, unless you know what you are doing.
 
-Variable | Purpose | Unit of measurement | Value interval / set / constraints | Remarks
--------- | ------- | ------------------- | ---------------------------------- | -------
-`(driver|passenger)_ac_t_target` | Target F1 / F2 output temperature | °C | |
-`(driver|passenger)_ac_t` | Current F1 / F2 output temperature | °C | |
-`cabinair_Vrate_(driver|passenger)_ac_target` | Target F1 / F2 output volume rate | m<sup>3</sup>/s | |
-`cabinair_Vrate_(driver|passenger)_ac` | Current F1 / F2 output volume rate | m<sup>3</sup>/s | |
-`cabinair_Vrate_(driver|passenger)_ac_humidity` | Current F1 / F2 humidity-relevant output volume rate | m<sup>3</sup>/s | [0, `cabinair_Vrate_(driver|passenger)_ac`] |
-`cabinair_Qrate_(driver|passenger)_ac` | Current F1 / F2 temperature rate | °C/s | ((`(driver|passenger)_ac_t` - `Cabinair_Temp`) / (`cabinair_V`)) * `cabinair_Vrate_(driver|passenger)_ac`
-`(driver|passenger)_ac_start_stop_delay` | Aggregate F1 / F2 start / stop delay | s | |
-`(driver|passenger)_ac_running_target` | Target F1 / F2 status | | {-1, 0, 1, 2} | -1 = pre-heating / -cooling in progress; 0 = stopped or running - maintenance; 1 = running - normal; 2 = running - eco
-`(driver|passenger)_ac_running` | Current F1 / F2 status | | {-1, 0, 1, 2} | -1 = pre-heating / -cooling in progress; 0 = stopped or running - maintenance; 1 = running - normal; 2 = running - eco
-`(driver|passenger)_ac_fan_sound_vol_target` | Target F1 / F2 fan sound volume | | [0, 1] | 0 = min; 1 = max
-`(driver|passenger)_ac_fan_sound_vol` | Current F1 / F2 fan sound volume | | [0, 1] | 0 = min; 1 = max
-`(driver|passenger)_ac_int_sound_vol_target` | Target F1 / F2 interior A/C sound volume | | [0, 1] | 0 = min; 1 = max
-`(driver|passenger)_ac_int_sound_vol` | Current F1 / F2 interior A/C sound volume | | [0, 1] | 0 = min; 1 = max
-`ac_ext_sound_vol_target` | Target exterior A/C sound volume | | [0, 1] | 0 = min; 1 = max
-`ac_ext_sound_vol` | Current exterior A/C sound volume | | [0, 1] | 0 = min; 1 = max
+Variable | Purpose | Unit | Values
+-------- | ------- | ---- | ------
+`(driver|passenger)_ac_t_target` | Target F1 / F2 output temperature | °C |
+`(driver|passenger)_ac_t` | Current F1 / F2 output temperature | °C |
+`cabinair_Vrate_(driver|passenger)_ac_target` | Target F1 / F2 output volume rate | m<sup>3</sup>/s |
+`cabinair_Vrate_(driver|passenger)_ac` | Current F1 / F2 output volume rate | m<sup>3</sup>/s |
+`cabinair_Vrate_(driver|passenger)_ac_humidity` | Current F1 / F2 humidity-relevant output volume rate | m<sup>3</sup>/s |
+`cabinair_Qrate_(driver|passenger)_ac` | Current F1 / F2 temperature rate | °C/s |
+`(driver|passenger)_ac_start_stop_delay` | Aggregate F1 / F2 start / stop delay | s |
+`(driver|passenger)_ac_running_target` | Target F1 / F2 status | | -1 = pre-heating<br/>0 = stopped or idle<br/>1 = running normally<br/>2 = running in eco
+`(driver|passenger)_ac_running` | Current F1 / F2 status | | -1 = pre-heating<br/>0 = stopped or idle<br/>1 = running normally<br/>2 = running in eco
+`(driver|passenger)_ac_fan_sound_vol_target` | Target F1 / F2 fan sound volume | | [0, 1]
+`(driver|passenger)_ac_fan_sound_vol` | Current F1 / F2 fan sound volume | | [0, 1]
+`(driver|passenger)_ac_int_sound_vol_target` | Target F1 / F2 interior A/C sound volume | | [0, 1]
+`(driver|passenger)_ac_int_sound_vol` | Current F1 / F2 interior A/C sound volume | | [0, 1]
+`ac_ext_sound_vol_target` | Target exterior A/C sound volume | | [0, 1]
+`ac_ext_sound_vol` | Current exterior A/C sound volume | | [0, 1]
 
 #### Constants of potential interest
 
-TBD
+The following are among the most significant—many more exist:
+
+Constant | Purpose | Unit | Values
+-------- | ------- | ---- | ------
+`cabinair_A_(driver|passenger)_ac` | F1 / F2 area of air exchange | m<sup>2</sup> | > 0
+`driver_ac_min_selectable_t` | A2's minimum temperature setting | °C | > 0
+`driver_ac_min_max_selectable_t_interval` | A2's minimum - maximum temperature setting interval | °C | > 0
+`ac_cooling_cabin_t_min` | No cooling will take place by F1 (in AM) / F2 if the cabin is *cooler* than that | °C | 
+`ac_cooling_output_t_min` | Minimum output temperature the A/C unit can attain | °C |
+`ac_cooling_loss_per_degree` | Efficiency drop of the A/C unit per degree of F1 (in AM) / F2 target output temperature's departure from current environment (A4 in FM) or cabin (A4 in RM) temperature in a *cooling* context | | (0, 1)
+`ac_heating_cabin_t_max` | No heating will take place by F1 (in AM) / F2 if the cabin is *warmer* than that | °C |
+`ac_heating_output_t_max` | Maximum output temperature the A/C unit can attain | °C |
+`ac_heating_loss_per_degree` | Efficiency drop of the A/C unit per degree of F1 (in AM) / F2 target output temperature's departure from current environment (A4 in FM) or cabin (A4 in RM) temperature in a *heating* context | |
+`(driver|passenger)_ac_effectiveness` | Multiplied by<br/>`cabinair_A_(driver|passenger)_ac`<br/>to artificially decrease (when < 1) or increase (when > 1) F1's / F2's effectiveness, without affecting corresponding output temperatures | | > 0
+`number_of_passenger_ac_units` | Same as `(driver|passenger)_ac_effectiveness` | | integer > 0
 
 #### Macros
 
-TBD
+Macro | Purpose
+`calculate_(driver|passenger)_ac_temps` | Calculates F1's / F2's output temperature
+`actualize_(driver|passenger)_ac_status` | Activates or deactivates F1 / F2
+`calculate_(driver|passenger)_ac_air_exchange_volumes` | Calculates F1's / F2's output air / humidity volume
