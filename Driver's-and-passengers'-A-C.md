@@ -102,7 +102,7 @@ F5 prevents the functions from starting (see also: [Cabin heater coupling](#cabi
 
 ### Reference
 
-This last section quickly addresses some of the customization facilities provided by the script, pertaining to the particular two functions.
+This last section quickly goes over some of the customization facilities provided by the script and pertaining to the particular two functions.
 
 #### Variables of potential interest
 
