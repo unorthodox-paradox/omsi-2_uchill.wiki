@@ -1,5 +1,7 @@
 This chapter provides details on the functionality offered by the script, as well as usage and customization information.
 
+It should be noted that, while effort has been put into making the discussion of each topic reasonably comprehensive, the script and its accompanying files remain the sole definitive source of information at all times. Formulated otherwise, this page and its linked ones are *not* destined to cover every detail and corner case there is, simply because, if this were the case, the resulting documentation would be harder to decipher than the script itself.
+
 ### Functions
 
 From a high-level perspective, the script implements various heating and cooling aspects of the vehicle. Each such aspect—which will be referred to as a *heating / cooling / humidity function* (or just *function*) henceforth—affects the vehicle's temperature and/or humidity in a specific way; specifically, it contributes energy (positively- or negatively-signed "heat") and/or humidity at a particular rate. Thus, the overall temperature and humidity difference per frame is simply the summation of the "amounts of heat / moisture" supplied by all functions. The sign of the resulting sum, positive or negative, is what determines whether a heating or a cooling effect, respectively, is observed.
@@ -19,7 +21,8 @@ A central function-related aspect that the script addresses extensively is the n
 The screenshot below summarizes the functions and attributes that are to be discussed in this section; the (regular expression) notation `[FA]\d(\:\s\{F\d(,\sF\d)*\})?` in the bordered boxes enclosing the buttons is to be interpreted as *"the attribute or function identified by this digit acts as an attribute of these functions"*.
 
 ![heating-panel](http://i.imgur.com/ccyFCes.png)
-Or equivalently using plain English:
+
+The next table summarizes the same information, also providing links to each active function's dedicated documentation page (attributes or functions acting as attributes have no pages of their own but are instead covered in the sections of the functions they act upon).
 
 Function or attribute | Name | Attribute of
 --------------------- | ---- | ---------------
