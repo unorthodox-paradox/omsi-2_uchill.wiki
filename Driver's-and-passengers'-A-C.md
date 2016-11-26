@@ -1,4 +1,4 @@
-### Abbreviation definitions
+### Definitions
 
 - *F1*, *A1*, ... : Function and attribute labels, as per the [overview](./Manual#overview)
 - *EM* : *Engine-assisted mode*, an *operational mode* (see below) of F1.
