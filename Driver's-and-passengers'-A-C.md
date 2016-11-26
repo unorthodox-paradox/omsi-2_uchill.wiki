@@ -100,15 +100,13 @@ The heating / cooling circuit is still in the process of heating up / cooling do
 The A/C unit is in some other start-up or shut-down state. | Maintenance profile
 F5 prevents the functions from starting (see also: [Cabin heater coupling](#cabin-heater-coupling)). | Maintenance profile
 
-***
-
 ### Reference
 
-This last section quickly addresses some of the customization facilities pertaining to the particular two functions.
+This last section quickly addresses some of the customization facilities provided by the script, pertaining to the particular two functions.
 
 #### Variables of potential interest
 
-Here are some variables that may be of some value to other scripts of yours. Note that reassigning any of them externally will likely cause my script to break, unless you know what you are doing.
+The following variables may be of some value to other scripts of yours. Note that reassigning any of them externally will likely cause my script to break, unless you know what you are doing.
 
 Variable | Purpose | Unit | Values
 -------- | ------- | ---- | ------
@@ -134,6 +132,7 @@ The following constants are among those affecting the two functions the most; ma
 
 Constant | Purpose | Unit | Values
 -------- | ------- | ---- | ------
+`cabinair_V` | The cabin's air volume; changing it affects all functions. | m<sup>3</sup> | > 0
 `cabinair_A_(driver|passenger)_ac` | F1 / F2 area of air exchange | m<sup>2</sup> | > 0
 `driver_ac_min_selectable_t` | A2's minimum temperature setting | °C | > 0
 `driver_ac_min_max_selectable_t_interval` | A2's minimum - maximum temperature setting interval | °C | > 0
