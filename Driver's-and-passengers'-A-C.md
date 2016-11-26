@@ -62,7 +62,7 @@ Both functions (F1 only when in AM mode) feature a secondary operational mode—
 
 ### Maintenance profile
 
-When (idle)[#idle-states], both functions (F1 only while in AM) in most cases revert to a *maintenance-like* state, wherein their fan speeds—thus also their output volumes—are reduced, A4 is implicitly set to RM (regardless of its actual setting) and the output temperature is automatically adjusted to that of the cabin. For the duration of this profile's enforcement, the A/C unit remains in a disabled, "stand-by" state, and A4's indicator blinks.
+When [idle](#idle-states), both functions (F1 only while in AM) in most cases revert to a *maintenance-like* state, wherein their fan speeds—thus also their output volumes—are reduced, A4 is implicitly set to RM (regardless of its actual setting) and the output temperature is automatically adjusted to that of the cabin. For the duration of this profile's enforcement, the A/C unit remains in a disabled, "stand-by" state, and A4's indicator blinks.
 
 ### Sounds
 
