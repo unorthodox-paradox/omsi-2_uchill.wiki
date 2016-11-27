@@ -16,7 +16,7 @@ F1, as suggested by its name, is responsible for heating and cooling the driver'
 
 ### Operational mode
 
-Depending on its controlling button's state, F1 operates in two primary modes: *EM* (button in "OFF" state) or *AM* (button in "ON" state). The former employs a mixture of cool and engine-heated air, while the later supplies air whose temperature is regulated by the roof-mounted A/C unit (in vehicles not having one, the availability of a smaller, driver-dedicated imaginary one is assumed).
+Depending on its controlling button's state, F1 may operate in either of the two following primary modes: *EM* (button in "OFF" state) or *AM* (button in "ON" state). The former employs a mixture of cool and engine-heated air, while the later supplies air whose temperature is regulated by the roof-mounted A/C unit (in vehicles not having one, the availability of a smaller, driver-dedicated imaginary one is assumed).
 
 F2 has no such operational mode, as it is always backed by the exterior A/C unit.
 
