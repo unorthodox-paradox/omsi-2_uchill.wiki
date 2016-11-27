@@ -32,7 +32,7 @@ F2's output temperature depends on the same factors as F1's output temperature i
 
 ### Output volume - Driver's A/C
 
-The volume of F1's air output generally depends on A3's setting. In EM, when A4 is in FM, the output volume additionally depends on the vehicle's velocity; in all other cases it is velocity-independent. Furthermore, in EM the maximum achievable output volume is the same regardless of A4, while in AM the maximum achievable output volume is considerably smaller when A4 is in RM than it is in FM.
+The volume of F1's air output generally depends on A3's setting. In EM, when A4 is in FM, the output volume additionally depends on the vehicle's velocity; in all other cases it is velocity-independent. Furthermore, in EM the maximum achievable output volume is the same regardless of A4, while in AM the maximum achievable output volume is considerably smaller when A4 is in RM than when it is in FM.
 
 ### Output volume - Passengers' A/C
 
