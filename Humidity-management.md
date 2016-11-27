@@ -59,7 +59,7 @@ From the instant the function gets triggered (as a result of e.g. its controller
 Unless F3 is active in AM / AS-AP, its controller's LED being in a *blinking* state indicates that the function is *inactive* or currently undergoing a *state transition*, i.e., being in the process of becoming active or inactive. Possible reasons:
 - The cabin humidity has dropped below F3's *minimum*, or has exceeded its *maximum humidity* limit, in a *dehumidification* or *humidification* context, respectively.
 - In AM, when the A/C unit has been deactivated to prevent damage due to the environment being severely cold or hot.
-- In CM, when the engine's has not yet warmed up sufficiently, or when the cabin's temperature has exceeded F5's *maximum heating* cabin temperature.
+- In CM, when the engine has not yet warmed up sufficiently, or when the cabin's temperature has exceeded F5's *maximum heating* cabin temperature.
 - Power supply is insufficient - master electrics switch is off or battery is depleted.
 
 Consequently:
