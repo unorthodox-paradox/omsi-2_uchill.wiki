@@ -88,14 +88,14 @@ As already mentioned in the [overview](./Manual#overview), *[F5](./Cabin-heaters
 
 ### Idle states
 
-Occasionally you will witness either function's controller's LED being in a *blinking* state, which generally indicates that the function (F1 only when in AM) is *inactive* or undergoing a *state transition*, i.e., being in the process of becoming active or inactive. The following table describes some such states that you are most likely to encounter:
+Occasionally you will witness either function's controller's LED being in a *blinking* state (unless electrics are disabled), which generally indicates that the function (F1 only when in AM) is *inactive* or undergoing a *state transition*, i.e., being in the process of becoming active or inactive. The following table describes some such states that you are most likely to encounter:
 
 Deactivation cause | What happens
 ------------------ | ------------
 The environment is severely *cold* or *hot* and the A/C unit has been deactivated to prevent damage. | [Maintenance profile](#maintenance-profile)
 The cabin temperature has exceeded the function's *maximum heating*, or has dropped below its *minimum* cooling limit, in a *heating* or *cooling* context, respectively. | Maintenance profile
 Power supply is insufficient - engine is off. | Maintenance profile
-Power supply is insufficient - master electrics switch is off or battery is depleted. | General shut down
+Power supply is insufficient - master electrics switch is off or battery is depleted. No LED blinking will be occurring in this case of course. | General shut down
 The heating / cooling circuit is still in the process of heating up / cooling down and its current output temperature is still, respectively, below or above the comfort limit (see also: [Inertia](#inertia)). | The A/C unit is active and its exterior sounds are audible, while the output volume of the functions affected, as well as their interior sounds—both fan- and A/C-emitted—are zeroed.
 The A/C unit is in some other start-up or shut-down state. | Maintenance profile
 F5 prevents the functions from starting (see also: [Cabin heater coupling](#cabin-heater-coupling)). | Maintenance profile
