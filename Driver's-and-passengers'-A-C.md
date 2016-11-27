@@ -72,7 +72,7 @@ The volume of the fan-related ones among the sounds is affected by the correspon
 
 ### Inertia
 
-From the instant either of the functions gets triggered (as a result of e.g. their controller being pushed or, in the case of F1, A2 being adjusted), several factors affect the overall delay, i.e., the time that must elapse, before they can begin actually contributing to the cabin's temperature (and its humidity, as a side effect) in the desired way; the primary among these factors are:
+From the instant either of the functions gets triggered (as a result of e.g. their controller being pushed or, in the case of F1 in AM, A2 being adjusted), several factors affect the overall delay, i.e., the time that must elapse, before they can begin actually contributing to the cabin's temperature (and its humidity, as a side effect) in the desired way; the primary among these factors are:
 - A random propagation delay (F1 in AM) for the A/C unit to even acknowledge its (hypothetical) activation signal.
 - Unless eco mode applies (F1 in AM), the environmental temperature's departure from the (targeted) output temperature of each function.
 - The time required for the A/C unit's heating / cooling circuit (F1 in AM) to reach a temperature that is "close enough" to the (targeted) output temperature of each function, so that its output can be perceived as "comfortable" by humans. In a heating context, for instance, if it is freezing cold outside, the A/C unit would not admit any air into the cabin until it is capable of heating it up to well above the freezing point.
