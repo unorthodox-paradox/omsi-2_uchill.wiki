@@ -15,7 +15,7 @@ This function provides humidity management capabilities to the vehicle: *Dehumid
 
 ### Operational mode
 
-Depending on whether the vehicle features a roof-mounted A/C unit or not, the function may operate in either of the two following primary modes: *AM* (A/C unit present) or *CM* (A/C unit absent). The former leverages the A/C unit's functionality for both dehumidification and humidification purposes, while the later is simply tied to the [cabin heater](./Cabin-heaters) function *(F5)*, providing solely dehumidification. Note that, strictly speaking, F3 is only a *real* function when operating in AM—in CM it is F5 that performs the actual work, while dehumidification is merely a side effect.
+Depending on whether the vehicle features a roof-mounted A/C unit or not, the function may operate in either of the two following primary modes: *AM* (A/C unit present) or *CM* (A/C unit absent). The former leverages the A/C unit's functionality for both dehumidification and humidification purposes, while the latter is simply tied to the [cabin heater](./Cabin-heaters) function *(F5)*, providing solely dehumidification. Note that, strictly speaking, F3 is only a *real* function when operating in AM—in CM it is F5 that performs the actual work, while dehumidification is merely a side effect.
 
 ### Effectiveness
 
@@ -30,7 +30,7 @@ It should also be noted that the "perceived" effectiveness of the function—inc
 
 The function features a secondary operational mode—let's refer to it as a profile to avoid confusion—that controls its "lifecycle", specifically with regard to its activation and deactivation conditions. Two settings pertain to this profile: *Manual (MS)* and *automatic (AS)*. The former applies regardless of the operational mode, whenever the function gets triggered as a result of its controller being pushed; the latter applies only in AM, in those cases where the function gets activated as the result of another function's operation.
 
-As already mentioned in the [overview](./Manual#overview), *F1* and *F2* act as attributes of F3 when the later is in AM. Specifically F3 is activated in AS-AP when, and for as long as, the following preconditions hold:
+As already mentioned in the [overview](./Manual#overview), *F1* and *F2* act as attributes of F3 when the latter is in AM. Specifically F3 is activated in AS-AP when, and for as long as, the following preconditions hold:
 - F3's controller is in its "OFF" state,
 - either or both of F1 (in AM), F2 are *active*, i.e., are in a *non*-[idle](./Driver's-and-passengers'-A-C#idle-states) state and their [eco profile](./Driver's-and-passengers'-A-C#economy-profile) is *not* in effect), and
 - cabin humidity levels are high or low enough for dehumidification or humidification respectively to be applicable.
@@ -45,7 +45,7 @@ Humidity management has no sounds of its own, depending either on [F2's](./Drive
 
 Both do the exact same thing, that is, both heat up the cabin via the cabin heaters. The (subtle) difference between the two lies in their (de-)activation conditions:
 - The former can be activated provided that the cabin's temperature is *below* F5's *maximum heating* cabin temperature. When active, it will keep on heating the cabin until this condition is satisfied, disregarding the level of cabin humidity, and "overriding" F3's "opinion" on the matter.
-- The later can likewise be activated provided that the cabin's temperature is low enough, but with the additional constraint that the cabin's humidity is *high* enough as well. When *either* of the two conditions is no longer true, F3 will become disabled and unavailable for use.
+- The latter can likewise be activated provided that the cabin's temperature is low enough, but with the additional constraint that the cabin's humidity is *high* enough as well. When *either* of the two conditions is no longer true, F3 will become disabled and unavailable for use.
 
 ### Inertia
 
