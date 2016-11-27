@@ -112,11 +112,11 @@ Variable | Purpose | Unit | Values
 -------- | ------- | ---- | ------
 `(driver|passenger)_ac_t_target` | Target F1 / F2 output temperature. | °C |
 `(driver|passenger)_ac_t` | Current F1 / F2 output temperature. | °C |
-`cabinair_Vrate_(driver|passenger)_ac_target` | Target F1 / F2 output volume rate. | m<sup>3</sup>/s |
-`cabinair_Vrate_(driver|passenger)_ac` | Current F1 / F2 output volume rate. | m<sup>3</sup>/s |
-`cabinair_Vrate_(driver|passenger)_ac_humidity` | Current F1 / F2 humidity-relevant output volume rate. | m<sup>3</sup>/s |
+`cabinair_Vrate_(driver|passenger)_ac_target` | Target F1 / F2 output volume rate. | m<sup>3</sup>/s | ≥ 0
+`cabinair_Vrate_(driver|passenger)_ac` | Current F1 / F2 output volume rate. | m<sup>3</sup>/s | ≥ 0
+`cabinair_Vrate_(driver|passenger)_ac_humidity` | Current F1 / F2 humidity-relevant output volume rate. | m<sup>3</sup>/s | ≥ 0
 `cabinair_Qrate_(driver|passenger)_ac` | Current F1 / F2 temperature rate. | °C/s |
-`(driver|passenger)_ac_start_stop_delay` | Aggregate F1 / F2 start / stop delay. | s | > 0
+`(driver|passenger)_ac_start_stop_delay` | Aggregate F1 / F2 start / stop delay. | s | ≥ 0
 `(driver|passenger)_ac_running_target` | Target F1 / F2 status. | | -1 = pre-heating/-cooling<br/>0 = stopped or running in maintenance<br/>1 = running normally<br/>2 = running in eco
 `(driver|passenger)_ac_running` | Current F1 / F2 status. | | -1 = pre-heating/-cooling<br/>0 = stopped or running in maintenance<br/>1 = running normally<br/>2 = running in eco
 `(driver|passenger)_ac_fan_sound_vol_target` | Target F1 / F2 fan sound volume. | | [0, 1]
