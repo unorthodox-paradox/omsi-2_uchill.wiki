@@ -132,7 +132,7 @@ The following constants are among those affecting the two functions the most; ma
 
 Constant | Purpose | Unit | Values
 -------- | ------- | ---- | ------
-`cabinair_V` | The cabin's air volume; *increasing* it weakens all functions, and vice versa. | m<sup>3</sup> | > 0
+`cabinair_V` | The cabin's air volume, *inversely proportional* to *all* functions' effectiveness. | m<sup>3</sup> | > 0
 `cabinair_A_(driver|passenger)_ac` | F1 / F2 area of air exchange. | m<sup>2</sup> | > 0
 `driver_ac_min_selectable_t` | A2's minimum temperature setting. | °C | > 0
 `driver_ac_min_max_selectable_t_interval` | A2's minimum - maximum temperature setting interval. | °C | > 0
