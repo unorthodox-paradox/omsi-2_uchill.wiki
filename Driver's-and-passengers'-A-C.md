@@ -88,7 +88,7 @@ As already mentioned in the [overview](./Manual#overview), *[F5](./Cabin-heaters
 
 ### Idle states
 
-Occasionally you will witness either function's controller's LED being in a *blinking* state, which generally indicates that the function (F1 only when in AM) is *inactive* (or at least is in the process of being (de-)activated). The following table describes some such states that you are most likely to encounter:
+Occasionally you will witness either function's controller's LED being in a *blinking* state, which generally indicates that the function (F1 only when in AM) is *inactive* or currently undergoing a state transition, i.e., being in the process of being activated or deactivated. The following table describes some such states that you are most likely to encounter:
 
 Deactivation cause | What happens
 ------------------ | ------------
