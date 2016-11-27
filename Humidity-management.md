@@ -79,7 +79,7 @@ Variable | Purpose | Unit | Values
 -------- | ------- | ---- | ------
 `auto_humidity_management` | Whether F3 is active in AM / AS-AP. | |  0 = false<br/>1 = true
 `ac_humidity_management_active` | Whether F3 is active in AM, regardless of the AP in effect. | | 0 = false<br/>1 = true
-`auto_humidity_management_start_stop_delay` | Aggregate F3 start / stop delay. | s |
+`auto_humidity_management_start_stop_delay` | Aggregate F3 start / stop delay. | s | > 0
 `cabin_heater_dehumidification_active` | Whether F3 is active in CM. | | 0 = false<br/>1 = true
 
 #### Constants of potential interest
