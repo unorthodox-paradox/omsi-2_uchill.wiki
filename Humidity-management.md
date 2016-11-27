@@ -51,7 +51,7 @@ Both do the exact same thing, that is, both heat up the cabin via the cabin heat
 
 From the instant the function gets triggered (as a result of e.g. its controller being pushed), several factors affect the overall delay, i.e., the time that must elapse, before it can begin actually contributing to the cabin's humidity, including:
 - A random propagation delay for either the A/C unit (when F3 is in AM) or the cabin heaters (in CM) to even acknowledge the activation signal. This factor affects F3's deactivation delay as well.
-- In AM, the environmental humidity humidity level's departure from the (targeted) cabin humidity.
+- In AM, the environmental humidity level's departure from the (targeted) cabin humidity.
 - In CM, the engine temperature's *negative* departure from a positive value considered "normal".
 
 ### Idle states
