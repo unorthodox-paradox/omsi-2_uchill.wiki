@@ -28,15 +28,15 @@ In AM, the output temperature's interval likewise depends on A2, with its minimu
 
 ### Output temperature - Passengers' A/C
 
-F2's output temperature depends on the same factors as F1's output temperature in A/C-based mode, except for A2, the setting of which does not affect it. Specifically, depending on the context—heating or cooling—, the output temperature is based on a predefined constant "baseline", i.e., a specific *ideal* heating / cooling temperature, rather than A2's setting.
+F2's output temperature depends on the same factors as F1's output temperature in AM, except for A2, the setting of which does not affect it. Specifically, depending on the context—heating or cooling—, the output temperature is based on a predefined constant "baseline", i.e., a specific *ideal* heating / cooling temperature, rather than A2's setting.
 
 ### Output volume - Driver's A/C
 
-The volume of F1's air output generally depends on A3's setting. In engine-assisted mode, when A4 is in FM, the output volume additionally depends on the vehicle's velocity; in all other cases it is velocity-independent. Furthermore, in EM the maximum achievable output volume is the same regardless of A4, while in AM the maximum achievable output volume is considerably smaller when A4 is in RM than it is in FM.
+The volume of F1's air output generally depends on A3's setting. In EM, when A4 is in FM, the output volume additionally depends on the vehicle's velocity; in all other cases it is velocity-independent. Furthermore, in EM the maximum achievable output volume is the same regardless of A4, while in AM the maximum achievable output volume is considerably smaller when A4 is in RM than it is in FM.
 
 ### Output volume - Passengers' A/C
 
-F2's output volume depends on the same factors as F1's output volume in A/C-based mode, except for A3, the setting of which does not affect it.
+F2's output volume depends on the same factors as F1's output volume in AM, except for A3, the setting of which does not affect it.
 
 ### Output humidity volume - Driver's A/C
 
