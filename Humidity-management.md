@@ -41,7 +41,7 @@ When in AS-AP, the LED indicator of F3's controller *blinks*.
 
 Humidity management has no sounds of its own, depending either on [F2's](./Driver's-and-passengers'-A-C#sounds), when in AM, or on [F5's](./Cabin-heaters#sounds) sounds, when in CM; in the former case it only uses the *interior* and *exterior A/C* of F2's sounds. The sound volume is static.
 
-### F5 vs F3 in CM, MS-AP
+### F5 vs F3 in CM
 
 Both do the exact same thing, that is, both heat up the cabin via the cabin heaters. The (subtle) difference between the two lies in their (de-)activation conditions:
 - The former can be activated provided that the cabin's temperature is *below* F5's *maximum heating* cabin temperature. When active, it will keep on heating the cabin until this condition is satisfied, disregarding the level of cabin humidity, and "overriding" F3's "opinion" on the matter.
