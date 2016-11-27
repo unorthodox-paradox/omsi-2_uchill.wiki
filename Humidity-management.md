@@ -39,7 +39,7 @@ When in AS-AP, the LED indicator of F3's controller *blinks*.
 
 ### Sounds
 
-Humidity management has no sounds of its own, depending either on [F2's](./Driver's-and-passengers'-A-C#sounds), when in AM, or on [F5's](./Cabin-heaters#sounds) sounds, when in CM; in the former case it only uses the *interior* and *exterior A/C* of F2's sounds. The sound volume is static.
+Humidity management has no sounds of its own, depending either on [F2's](./Driver's-and-passengers'-A-C#sounds), when in AM, or on [F5's](./Cabin-heaters#sounds) sounds, when in CM; in the former case it only uses the *interior* and *exterior A/C*-related ones of F2's sounds. The function's sound volume is static.
 
 ### F5 vs F3 in CM
 
