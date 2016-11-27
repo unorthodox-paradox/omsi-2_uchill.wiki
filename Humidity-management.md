@@ -60,7 +60,7 @@ Unless F3 is active in AM / AS-AP, its controller's LED being in a *blinking* st
 - The cabin humidity has dropped below F3's *minimum*, or has exceeded its *maximum humidity* limit, in a *dehumidification* or *humidification* context, respectively.
 - In AM, when the A/C unit has been deactivated to prevent damage due to the environment being severely cold or hot.
 - In CM, when the engine has not yet warmed up sufficiently, or when the cabin's temperature has exceeded F5's *maximum heating* cabin temperature.
-- Power supply is insufficient - master electrics switch is off or battery is depleted.
+- The engine is not running.
 
 Consequently:
 - In AM, the A/C unit is deactivated, unless needed by another function.
