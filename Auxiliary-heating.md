@@ -46,7 +46,7 @@ The following constants are among those affecting F4 the most; more are availabl
 Constant | Purpose | Unit | Values
 -------- | ------- | ---- | ------
 `heizung_Qrate_auxheat` | Rate at which F4 heats the engine. | J/s | > 0
-`auxheat_engine_t_max` | F4 will stop heating the engine once the latter's temperature exceeds this value. °C | > 0
+`auxheat_engine_t_max` | F4 will stop heating the engine once the latter's temperature exceeds this value. | °C | > 0
 
 #### Macros
 
