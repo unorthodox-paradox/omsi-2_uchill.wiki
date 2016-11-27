@@ -141,7 +141,7 @@ Constant | Purpose | Unit | Values
 `ac_cooling_loss_per_degree` | Efficiency drop of the A/C unit per degree of F1's (in AM) / F2's target output temperature's departure from current environment (A4 in FM) or cabin (A4 in RM) temperature in a *cooling* context. | | (0, 1)
 `ac_heating_cabin_t_max` | No heating will take place by F1 (in AM) / F2 if the cabin is *warmer* than that. | °C |
 `ac_heating_output_t_max` | Maximum output temperature the A/C unit can attain. | °C |
-`ac_heating_loss_per_degree` | Efficiency drop of the A/C unit per degree of F1's (in AM) / F2's target output temperature's departure from current environment (A4 in FM) or cabin (A4 in RM) temperature in a *heating* context. | |
+`ac_heating_loss_per_degree` | Efficiency drop of the A/C unit per degree of F1's (in AM) / F2's target output temperature's departure from current environment (A4 in FM) or cabin (A4 in RM) temperature in a *heating* context. | | (0, 1)
 `(driver|passenger)_ac_effectiveness` | Multiplied by<br/>`cabinair_A_(driver|passenger)_ac`<br/>to artificially decrease (when < 1) or increase (when > 1) F1's / F2's effectiveness, without affecting corresponding output temperatures. | | > 0
 `number_of_passenger_ac_units` | Same as `(driver|passenger)_ac_effectiveness`. | | integer > 0
 
