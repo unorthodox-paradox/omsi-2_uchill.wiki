@@ -88,6 +88,7 @@ The following constants are among those affecting F3 the most; many more are ava
 
 Constant | Purpose | Unit | Values
 -------- | ------- | ---- | ------
+`cabinair_V` | The cabin's air volume; *every* function's but *F4*'s effectiveness is *inversely proportional* to this value.| m<sup>3</sup> | > 0
 `auto_humidity_management_dehumidification_start_rel_cabin_humidity_max` | F3 in AM / AS-AP will only get triggered for *dehumidification* when the cabin's *relative* humidity *exceeds* this threshold. | | (0, 1)
 `auto_humidity_management_humidification_start_rel_cabin_humidity_min` | F3 in AM / AS-AP will stop *dehumidifying* the cabin's air when its *relative* humidity falls *below* this limit. | | (0, 1)
 `auto_humidity_management_dehumidification_stop_rel_cabin_humidity_min` | F3 in AM / AS-AP will only get triggered for *humidification* when the cabin's *relative* humidity is *lower* than this threshold. | | (0, 1)
