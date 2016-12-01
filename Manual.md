@@ -52,7 +52,43 @@ This section links to secondary features that do not affect the vehicle's temper
 
 ### Common use cases
 
-TBD
+This section serves as a *TL;DR*, providing some practical examples / guidelines to those readers feeling disinclined to read this entire page.
+
+#### Cooling the vehicle
+
+Use [F1](./Driver's-and-passengers'-A-C) in *AM*, adjusting A2 and A3 as needed, combined with [F2](./Driver's-and-passengers'-A-C). Also, *unless* the cabin is *colder* than the environment, it actually helps keeping windows, hatches and, if possible, doors *open*.
+
+#### Heating the vehicle
+
+When it is *moderately* or *severely* cold outside, use [F5](./Cabin-heaters) combined with F1 in *EM*, adjusting A2 and A3 as needed. You can additionally use [F4](./Auxiliary-heating) to speed up F5's start-up time and, if available in *AM*, [F3](./Humidity-management), so as to prevent the air inside from drying out too much.
+
+When it is just *mildly* cold to neutral outside, you can either use F1 (in either operational mode) and/or F2, or leverage the engine, as well as, potentially, the [GhE](./Greenhouse-effect), as an implicit "heat" source; the latter two combined, if given some time, can increase the cabin's temperature by several degrees, even during the winter.
+
+#### Dehumidifying the vehicle
+
+When dehumidification is your primary concern, your options are as follows:
+* Use F3 if available in AM.
+* Use F5 if temperature constraints permit it.
+* If the air outside is *drier* than the air inside—typically being the case in a cooling context—, allow cabin - environment air exchange by:
+    * Opening windows, hatches, and doors.
+    * Using F1 and/or F2 in AM, and *A4* set to *FM*.
+* Otherwise reduce air exchange by:
+    * Closing windows, hatches, and doors.
+    * Disabling F1 and F2 if possible, or at least switch A4 to *RM*.
+
+These approaches should also help demist windows that are fogged on the *interior* side.
+
+#### Humidifying the vehicle
+
+When humidification is your primary concern, your options are as follows:
+* Use F3 is available in AM.
+* Disable any heat-contributing function you may be using, if temperature constraints permit doing so.
+* If the air outside is *more moist* than the air inside—typically occurring in a heating context—, allow cabin - environment air exchange by:
+    * Opening windows, hatches, and doors.
+    * Using F1 and/or F2 in AM, and A4 set to FM.
+* Otherwise reduce air exchange by:
+    * Closing windows, hatches, and doors.
+    * Disabling F1 and F2 if possible, or at least switch A4 to RM.
 
 ### Technical documentation
 
@@ -94,6 +130,10 @@ Variable | Purpose | Unit | Values
 `cabin_heaters_running(_target)?` | Current / Target F5 status. | | boolean
 `cabin_heaters_start_stop_delay` | Aggregate F5 start / stop delay. | s | ≥ 0
 `cabin_heaters_sound_vol(_target)?` | Current / Target F5 sound volume. | | [0, 1]
+`cabinair_Qrate_ghe(_plus_losses)?` | Net / pure GhE temperature increase rate. | °C/s | ≥ 0
+`(env|cabin)_dew_point` | A rough estimate of the cabin's / environment's dew point, employed by the WME. | °C |
+`env_rel_humidity` | A rough estimate of the environment's relative humidity. | °C |
+`cabin_window_(int|ext)_misting(_target)?` | Current / Target WME degree on the inside / outside. | | [0, 1]
 
 #### Constants of potential interest
 
@@ -131,8 +171,11 @@ Constant | Purpose | Unit | (Recommended) Values
 `cabin_heater_turbo_mode_engine_t_max` | | °C | > 0
 `cabin_heater_turbo_mode_effectiveness_increase_factor` | | > 0
 `cabin_heater_effectiveness` | | > 0
+`ghe_t_increase_rate_max` | | > 0
+`ghe_time_max` | | > 0
+`cabin_window_misting_rel_humidity_min` | | (0, 1)
 
-#### Macros
+#### Macros of potential interest
 
 Whether you have found yourself in a dead-end, due to none of the exposed constants enabling you to adapt the script's functionality sufficiently so that it satisfies your requirements, thus being forced to modify the script itself, or just seek further information, consider visiting the macros enumerated below as a first step:
 
