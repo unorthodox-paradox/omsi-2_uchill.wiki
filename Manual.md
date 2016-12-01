@@ -96,7 +96,7 @@ Variable | Purpose | Unit | Values
 `auxheat_start_stop_delay` | Aggregate F4 start / stop delay. | s | ≥ 0
 `auxheat_sound_vol(_target)?` | Current / Target F4 sound volume. | | [0, 1]
 `cabin_heater_t(_target)?` | Current / Target F5 output temperature. | °C |
-`cabinair_Vrate_cabin_heater(_target)?` | Current / Target F5 output volume. | m<sup>3</sup> | ≥ 0
+`cabinair_Vrate_cabin_heater(_target)?` | Current / Target F5 output volume. | m<sup>3</sup>/s | ≥ 0
 `cabin_heaters_running(_target)?` | Current / Target F5 status. | | boolean
 `cabin_heaters_start_stop_delay` | Aggregate F5 start / stop delay. | s | ≥ 0
 `cabin_heaters_sound_vol(_target)?` | Current / Target F5 sound volume. | | [0, 1]
