@@ -1,6 +1,12 @@
+### Definitions
+
+Abbreviation | Meaning
+------------ | -------
+*GhE* | Greenhouse-like effect
+
 ### Introduction
 
-The script simulates the [greenhouse](https://en.wikipedia.org/wiki/Greenhouse_effect#Real_greenhouses)-like effect *(GhE)* the sun has on the vehicle, that can cause the cabin's temperature to rise significantly during the warm hours of the day.
+The script simulates the [greenhouse](https://en.wikipedia.org/wiki/Greenhouse_effect#Real_greenhouses)-like effect that the sun has on the vehicle, that can cause the cabin's temperature to rise significantly during the warm hours of the day.
 
 ### Effectiveness
 
