@@ -26,7 +26,7 @@ You might run into issues if some of your targeted vehicle's scripts *are themse
 
 ### Sound integration
 
-For the sounds to become audible, you will have to couple the sound hooks (covered in $TBD) with the desired sound files, via the vehicle's sound configuration file.
+For the sounds to become audible, you will have to couple the [sound hooks](/Manual#variables-of-potential-interest) with the desired sound files, via the vehicle's sound configuration file.
 
 Below you will find a (simplistic) *sample* `sound_NL263_15.cfg` excerpt (i.e., it targets the *15-meter* version of the bus *specifically*). To use it, you need to copy the following files to `<OMSI>\Vehicles\MAN_NL_NG_263\Sound\misc\Klima`:
 * `AC.wav`, `aircon.wav`, included in [Morphi](http://www.omnibussimulator.de/forum/index.php?page=User&userID=531)'s [Citaro](http://www.omnibussimulator.de/forum/index.php?page=Thread&threadID=27848) mod pack (version 4.3 referenced)
@@ -223,5 +223,5 @@ Find and replace the section spanning from `Umluftheizung[...]` up to the end of
 This falls outside the scope of this discussion—I haven't even tried it myself yet, so this is purely theoretical—but, in a nutshell, one would have to:
 
 1. Create the fog textures to be displayed on the windows' interior and exterior side (if you feel adventurous you could also experiment with frost textures, although some further scripting would be necessary in that case).
-1. Bind the textures to the misting hooks (see $TBD) or any other variables being to some extent dependent on the former via the vehicle's model configuration file.
+1. Bind the textures to the [misting hooks](/Manual#variables-of-potential-interest) or any other variables being to some extent dependent on the former via the vehicle's model configuration file.
 1. Modify the wiper script so that it handles fog on the (exterior side of the) windshield similarly to the way it handles precipitation; in other words, it should clearing windshield-accumulated mist with the wipers should be made possible.
