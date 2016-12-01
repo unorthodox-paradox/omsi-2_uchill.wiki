@@ -13,7 +13,7 @@ This function controls the cabin heaters, which employ water heated up by the en
 The following list enumerates the factors affecting the function's performance:
 * The engine's temperature is used to determine F5's output temperature.
 * A (statically defined) performance factor affects F5's output volume.
-* When F4 is active and the engine's temperature is lower than a maximum limiting value, F5's output volume is significantly (artificially) increased further so as to boost the heating rate. The function is said to be in *turbo profile* when in this state.
+* When F4 is active, the engine's temperature is lower than a maximum limiting value, and the environment is as well colder than (a different) maximum limiting value, F5's output volume is significantly (artificially) increased further so as to boost the heating rate initially. The function is said to operate *turbo profile* when in this state.
 
 ### Humidity management coupling
 
