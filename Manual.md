@@ -24,7 +24,7 @@ The screenshot below summarizes the functions and attributes that are to be disc
 
 ![heating-panel](http://i.imgur.com/ikvyusw.png)
 
-The next table summarizes the same information, also providing links to each active function's dedicated documentation page (attributes or functions acting as attributes have no pages of their own but are instead covered in the sections of the functions they act upon).
+The next table summarizes the same information, also providing links to each active function's dedicated documentation page (attributes or functions acting as attributes have no pages of their own but are instead covered in the sections of the functions *they act upon*).
 
 Function or attribute | Name | Attribute of
 --------------------- | ---- | ---------------
