@@ -17,7 +17,9 @@ The following list enumerates the factors affecting the function's performance:
 
 ### Humidity management coupling
 
-In vehicles not having a roof-mounted A/C unit, a [mutual coupling](./Humidity-management#activation-profile-and-ac-based-heating--cooling-function-coupling) between this function and *F3* exists. When both functions are active, F5 takes precedence (see also: [F5 vs F3 in CM](./Humidity-management#f5-vs-f3-in-cm)).
+In vehicles not having a roof-mounted A/C unit, a [mutual coupling](./Humidity-management#activation-profile-and-ac-based-heating--cooling-function-coupling) between this function and *F3* exists. When both functions are active, F5 takes precedence. 
+
+See also: [F5 vs F3 in CM](./Humidity-management#f5-vs-f3-in-cm)
 
 ### Sounds
 
