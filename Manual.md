@@ -103,7 +103,7 @@ Variable | Purpose | Unit | Values
 
 #### Constants of potential interest
 
-The following constants are among those affecting the two functions the most; many more are available.
+The following constants are among the most significant; several more are available.
 
 Constant | Purpose | Unit | (Recommended) Values
 -------- | ------- | ---- | --------------------
@@ -140,10 +140,11 @@ Constant | Purpose | Unit | (Recommended) Values
 
 #### Macros
 
-Whether you have found yourself in a situation where none of the exposed constants enable you to adapt the script's functionality sufficiently to your requirements, and are thus forced to modify the script itself, or just seek further information, consider visiting the macros enumerated below as a first step:
+Whether you have found yourself in a dead-end, due to none of the exposed constants enabling you to adapt the script's functionality sufficiently so that it satisfies your requirements, thus being forced to modify the script itself, or just seek further information, consider visiting the macros enumerated below as a first step:
 
 Macro | Purpose
 ----- | -------
+`cabinair_frame` |
 `calculate_(driver|passenger)_ac_temps` | Calculates F1's / F2's output temperature.
 `actualize_(driver|passenger)_ac_status` | Activates or deactivates F1 / F2.
 `calculate_(driver|passenger)_ac_air_exchange_volumes` | Calculates F1's / F2's output air / humidity volume.
@@ -154,3 +155,5 @@ Macro | Purpose
 `calculate_cabin_heater_temps` | Calculates F5's output temperature.
 `actualize_cabin_heater_status` | Activates or deactivates F5.
 `actualize_cabin_heater_sound` | Determines the cabin heaters' (thus also F3's, potentially) sound volume.
+`ghe_impact` |
+`calculate_cabin_window_(int|ext)_misting_degree` |
