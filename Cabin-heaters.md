@@ -44,39 +44,3 @@ F3 is considered idle when, in addition to its controller being in the "ON" stat
 * The engine is not running, the master electrics switch is off or the battery is depleted.
 
 Note that sound playback will only cease once both F3 *and* F5, if applicable, enter an idle or disabled state.
-
-### Reference
-
-#### Variables
-
-Variable | Purpose | Unit | Values
--------- | ------- | ---- | ------
-`cabin_heater_t(_target)?` | Current / Target F5 output temperature. | °C |
-`cabinair_Vrate_cabin_heater(_target)?` | Current / Target F5 output volume. | m<sup>3</sup> | ≥ 0
-`cabin_heaters_running(_target)?` | Current / Target F5 status. | | boolean
-`cabin_heaters_start_stop_delay` | Aggregate F5 start / stop delay. | s | ≥ 0
-`cabin_heaters_sound_vol(_target)?` | Current / Target F5 sound volume. | | [0, 1]
-
-
-#### Constants
-
-Constant | Purpose | Unit | Values
--------- | ------- | ---- | ------
-`cabinair_V` | | m<sup>3</sup> | > 0
-`cabinair_A_cabin_heater` | | m<sup>2</sup> | > 0
-`cabin_heater_cabin_t_max` | | °C | > 0
-`cabin_heater_engine_t_min` | | °C | > 0
-`number_of_cabin_heaters` | | | integer > 0
-`cabin_heater_turbo_mode_env_t_max` | | °C |
-`cabin_heater_turbo_mode_engine_t_max` | | °C | > 0
-`cabin_heater_turbo_mode_effectiveness_increase_factor` | | > 0
-`cabin_heater_effectiveness` | | > 0
-
-#### Macros
-
-Macro | Purpose
------ | -------
-`calculate_cabin_heater_temps` | Calculates F5's output temperature.
-`actualize_cabin_heater_status` | Activates or deactivates F5.
-`actualize_cabin_heater_sound` | Determines the cabin heaters' (thus also F3's, potentially) sound volume.
-`cabinair_temp` | 
