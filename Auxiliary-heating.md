@@ -36,8 +36,7 @@ Variable | Purpose | Unit | Values
 -------- | ------- | ---- | ------
 `auxheat_active` | Whether F4 is active. | | boolean
 `auxheat_start_stop_delay` | Aggregate F4 start / stop delay. | s | ≥ 0
-`auxheat_sound_vol_target` | Target F4 sound volume. | | {0, 1}
-`auxheat_sound_vol` | Current F4 sound volume. | | [0, 1]
+`auxheat_sound_vol(_target)?` | Target / Current F4 sound volume. | | {0, 1}
 
 #### Constants of potential interest
 
