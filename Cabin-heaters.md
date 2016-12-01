@@ -2,7 +2,7 @@
 
 Abbreviation | Meaning
 ------------ | -------
-*FX*, *AX*| Function and attribute labels, as per the [overview](./Manual#overview).
+*FX*, *AX*| Function label as per the [overview](./Manual#overview).
 
 ### Introduction
 
