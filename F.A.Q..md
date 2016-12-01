@@ -21,7 +21,7 @@ Needless to say, I will most certainly disregard anything along the lines of:
 
 Yep, I will enthusiastically accept those! Whatever mistake you spot, be it missing punctuation, erroneous spelling or syntax, or a sentence making no sense at all, please let me know in an [issue](../issues).
 
-#### Will you advance this script further? Do you have any concrete plans or ideas?
+#### Will you further advance the script? Do you have any concrete plans / ideas?
 
 Chances are that I won't—I have already spent way too much time on this. Some of the following items used to be on my to-do list, others are merely a product of daydreaming:
 
