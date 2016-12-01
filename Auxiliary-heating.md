@@ -6,7 +6,7 @@ Abbreviation | Meaning
 
 ### Introduction
 
-This function interfaces with an (imaginary) auxiliary power unit to pre-heat the engine, as well as the water—which is normally engine-heated—employed by [F5](./Cabin-heaters), in order to, in the former case, assist ignition, as well as, in the latter, boost F5's initial effectiveness, under cold environmental conditions. When active, F4 also minimally and implicitly heats the cabin itself.
+This function interfaces with an (imaginary) auxiliary power unit to pre-heat the engine, as well as the water—which is normally engine-heated—employed by [F5](./Cabin-heaters), in order to, in the former case, assist ignition, as well as, in the latter, boost F5's initial effectiveness, under cold environmental conditions. When active, F4 also minimally and implicitly heats the cabin itself (actually the engine itself does, as a result of being--due to this function and/or normal operation--warmer than the cabin).
 
 ### Effectiveness
 
