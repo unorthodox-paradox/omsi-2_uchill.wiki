@@ -110,20 +110,15 @@ The following variables might be of some value to other scripts. Note that reass
 
 Variable | Purpose | Unit | Values
 -------- | ------- | ---- | ------
-`(driver|passenger)_ac_t_target` | Target F1 / F2 output temperature. | °C |
-`(driver|passenger)_ac_t` | Current F1 / F2 output temperature. | °C |
-`cabinair_Vrate_(driver|passenger)_ac_target` | Target F1 / F2 output volume rate. | m<sup>3</sup>/s | ≥ 0
-`cabinair_Vrate_(driver|passenger)_ac` | Current F1 / F2 output volume rate. | m<sup>3</sup>/s | ≥ 0
+`(driver|passenger)_ac_t(_target)?` | Target / Current F1 / F2 output temperature. | °C |
+`cabinair_Vrate_(driver|passenger)_ac(_target)?` | Target / Current F1 / F2 output volume rate. | m<sup>3</sup>/s | ≥ 0
 `cabinair_Vrate_(driver|passenger)_ac_humidity` | Current F1 / F2 humidity-relevant output volume rate. | m<sup>3</sup>/s | ≥ 0
 `cabinair_Qrate_(driver|passenger)_ac` | Current F1 / F2 temperature rate. | °C/s |
 `(driver|passenger)_ac_start_stop_delay` | Aggregate F1 / F2 start / stop delay. | s | ≥ 0
-`(driver|passenger)_ac_running_target` | Target F1 / F2 status. | | -1 = pre-heating/-cooling<br/>0 = stopped or running in maintenance<br/>1 = running normally<br/>2 = running in eco
-`(driver|passenger)_ac_running` | Current F1 / F2 status. | | -1 = pre-heating/-cooling<br/>0 = stopped or running in maintenance<br/>1 = running normally<br/>2 = running in eco
-`(driver|passenger)_ac_fan_sound_vol_target` | Target F1 / F2 fan sound volume. | | [0, 1]
-`(driver|passenger)_ac_fan_sound_vol` | Current F1 / F2 fan sound volume. | | [0, 1]
-`(driver|passenger)_ac_int_sound_vol_target` | Target F1 / F2 interior A/C sound volume. | | [0, 1]
-`(driver|passenger)_ac_int_sound_vol` | Current F1 / F2 interior A/C sound volume. | | [0, 1]
-`ac_ext_sound_vol_target` | Target exterior A/C sound volume. | | [0, 1]
+`(driver|passenger)_ac_running(_target)?` | Target / Current F1 / F2 status. | | -1 = pre-heating/-cooling<br/>0 = stopped or running in maintenance<br/>1 = running normally<br/>2 = running in eco
+`(driver|passenger)_ac_fan_sound_vol(_target)?` | Target / Current F1 / F2 fan sound volume. | | [0, 1]
+`(driver|passenger)_ac_int_sound_vol(_target)?` | Target / Current F1 / F2 interior A/C sound volume. | | [0, 1]
+`ac_ext_sound_vol(_target)?` | Target / Current exterior A/C sound volume. | | [0, 1]
 `ac_ext_sound_vol` | Current exterior A/C sound volume. | | [0, 1]
 
 #### Constants of potential interest
@@ -151,8 +146,8 @@ Whether you have found yourself in a situation where none of the exposed constan
 
 Macro | Purpose
 ----- | -------
-`calculate_(driver|passenger)_ac_temps` | Calculates the F1's / F2's output temperature.
+`calculate_(driver|passenger)_ac_temps` | Calculates F1's / F2's output temperature.
 `actualize_(driver|passenger)_ac_status` | Activates or deactivates F1 / F2.
 `calculate_(driver|passenger)_ac_air_exchange_volumes` | Calculates F1's / F2's output air / humidity volume.
-`actualize_(driver|passenger|ext)_ac_sound` |
+`actualize_(driver|passenger|ext)_ac_sound` | Determines F1's / F2's fan / interior A/C sound volume and consequently the two functions' states' effect along with that of F3 on the sound volume of the roof-mounted A/C unit.
 `cabinair_frame` |
