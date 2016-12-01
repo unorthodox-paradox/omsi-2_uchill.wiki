@@ -19,4 +19,4 @@ The following factors directly affect the function's intensity:
 
 ### Effect on other functions
 
-When at its zenith, the GhE, by default, significantly reduces the cooling rate of *F1* (in AM) and *F2* (not accounting for either of them running in economy profile) and lowers their maximum cooling ability by a few degrees. Furthermore, the GhE (artificially) weakens, i.e., reduces, the rate of thermal loss occurring due to air exchange with the environment (because of an open window, for instance), occurring when the cabin is *warmer* than the environment.
+When at its zenith, the GhE, by default, significantly reduces the cooling rate of *F1* (in AM) and *F2* (not accounting for either of them running in economy profile) and lowers their maximum cooling ability by a few degrees. Furthermore, the GhE (artificially) weakens, i.e., reduces, the rate of energy loss occurring due to air movement (because of e.g. open windows), when the cabin is *warmer* than the environment.
