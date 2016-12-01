@@ -39,7 +39,7 @@ Function or attribute | Name | Attribute of
 *F5* | [Cabin heaters](./Cabin-heaters) | *F1*, *F2*<sup>[2](#function-table-remark-2)</sup>, *F4*<sup>[3](#function-table-remark-3)</sup>
 
 <sub><a name="function-table-remark-1">1</a>: Not implemented - does nothing.</sub><br/>
-<sub><a name="function-table-remark-2">2</a>: Only in vehicles having a roof-mounted A/C unit.</sub>
+<sub><a name="function-table-remark-2">2</a>: Only in vehicles having a roof-mounted A/C unit.</sub><br/>
 <sub><a name="function-table-remark-3">3</a>: Only in vehicles without a roof-mounted A/C unit.</sub>
 
 #### Passive functions
