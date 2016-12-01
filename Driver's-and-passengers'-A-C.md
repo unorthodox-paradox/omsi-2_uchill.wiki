@@ -149,5 +149,5 @@ Macro | Purpose
 `calculate_(driver|passenger)_ac_temps` | Calculates F1's / F2's output temperature.
 `actualize_(driver|passenger)_ac_status` | Activates or deactivates F1 / F2.
 `calculate_(driver|passenger)_ac_air_exchange_volumes` | Calculates F1's / F2's output air / humidity volume.
-`actualize_(driver|passenger|ext)_ac_sound` | Determines F1's / F2's fan / interior A/C sound volume and consequently the two functions' states' effect along with that of F3 on the sound volume of the roof-mounted A/C unit.
+`actualize_(driver|passenger|ext)_ac_sound` | Determines F1's / F2's fan / interior A/C sound volume and consequently the two functions' effect, along with that of F3, on the roof-mounted A/C unit's sound volume.
 `cabinair_frame` |
