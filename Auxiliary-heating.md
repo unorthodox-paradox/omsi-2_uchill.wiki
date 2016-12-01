@@ -23,36 +23,3 @@ F4's activation delay depends on the engine's temperature's negative departure f
 ### Idle states
 
 When the function's controller's LED is in a blinking state, F4 is either in the process of starting up, or inactive because its targeted engine temperature—which is statically defined—has been achieved.
-
-### Reference
-
-This last section quickly goes over some of the customization facilities provided by the script and pertaining to the particular function.
-
-#### Variables of potential interest
-
-The following variables might be of some value to other scripts. Note that reassigning any of them externally will likely cause this script to break, unless you know what you are doing.
-
-Variable | Purpose | Unit | Values
--------- | ------- | ---- | ------
-`auxheat_active` | Whether F4 is active. | | boolean
-`auxheat_start_stop_delay` | Aggregate F4 start / stop delay. | s | ≥ 0
-`auxheat_sound_vol(_target)?` | Current / Target F4 sound volume. | | {0, 1}
-
-#### Constants of potential interest
-
-The following constants are among those affecting F4 the most; more are available.
-
-Constant | Purpose | Unit | Values
--------- | ------- | ---- | ------
-`heizung_Qrate_auxheat` | Rate at which F4 heats the engine. | J/s | > 0
-`auxheat_engine_t_max` | F4 will stop heating the engine once the latter's temperature exceeds this value. | °C | > 0
-
-#### Macros
-
-Whether you have found yourself in a situation where none of the exposed constants enable you to adapt the script's functionality sufficiently to your requirements, and are thus forced to modify the script itself, or just seek further information, consider visiting the macros enumerated below as a first step:
-
-Macro | Purpose
------ | -------
-`actualize_auxheat_status` | Activates or deactivates F4.
-`actualize_auxheat_sound` |
-`cabinair_frame` | The section marked as auxheat-relevant towards the macro's end performs the actual engine heating.
