@@ -6,7 +6,7 @@ Abbreviation | Meaning
 
 ### Introduction
 
-This function controls the cabin heaters, which employ water heated up by the engine and/or *[F4]*(.Auxiliary-heating) to heat up the cabin's passenger area. It is by far the most effective of all active heating functions.
+This function controls the cabin heaters, which employ water heated up by the engine and/or *[F4](./Auxiliary-heating)* to heat up the cabin's passenger area. It is by far the most effective of all active heating functions.
 
 ### Effectiveness
 
