@@ -10,7 +10,7 @@ This function interfaces with an (imaginary) auxiliary power unit to pre-heat th
 
 ### Effectiveness
 
-F4's effectiveness is proportional to the environmental temperature and the engine's volume; the second factor falls outside of this script's responsibilities, as defined in the engine script.
+F4's effectiveness is proportional to the environmental temperature and the engine's volume; the second factor falls outside of this script's responsibilities, as it is the engine script that affects it.
 
 ### Sounds
 
