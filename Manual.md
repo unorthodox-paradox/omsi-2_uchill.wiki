@@ -42,7 +42,7 @@ Function or attribute | Name | Attribute of
 
 #### Passive functions
 
-TBD
+*Passive functions* are functions that the user has no (direct) control over. While several such functions are implemented by the script, the sole one of them that is worth taking a closer look at, due to being new to OMSI-land, is that of the [greenhouse effect](./Greenhouse-effect).
 
 ##### Greenhouse effect
 
