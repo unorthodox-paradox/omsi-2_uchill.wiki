@@ -90,7 +90,7 @@ When humidification is your primary concern, your options are as follows:
     * Closing windows, hatches, and doors.
     * Disabling F1 and F2 if possible, or at least switch A4 to RM.
 
-### Technical documentation
+### Technical documentation / Reference
 
 This last section quickly goes over the internal workings of the script and presents some of its customization facilities.
 
@@ -120,7 +120,7 @@ Variable | Purpose | Unit | Values
 `(((driver|passenger)_ac_(fan|int))|(ac_ext))_sound_vol(_target)?` | Current / Target F1 / F2 fan or interior A/C sound volume, or volume of sound emitted by roof-mounted A/C unit. | | [0, 1]
 `auto_humidity_management` | Whether F3 is active in AM / AS-AP. | |  boolean
 `ac_humidity_management_active` | Whether F3 is active in AM, regardless of the AP in effect. | | boolean
-`auto_humidity_management_start_stop_delay` | Aggregate F3 start / stop delay. | s | ≥ 0
+`auto_humidity_management_start_stop_delay` | Aggregate start / stop delay of F3 in AM. | s | ≥ 0
 `cabin_heater_dehumidification_active` | Whether F3 is active in CM. | | boolean
 `auxheat_active` | Whether F4 is active. | | boolean
 `auxheat_start_stop_delay` | Aggregate F4 start / stop delay. | s | ≥ 0
@@ -128,12 +128,12 @@ Variable | Purpose | Unit | Values
 `cabin_heater_t(_target)?` | Current / Target F5 output temperature. | °C |
 `cabinair_Vrate_cabin_heater(_target)?` | Current / Target F5 output volume. | m<sup>3</sup>/s | ≥ 0
 `cabin_heaters_running(_target)?` | Current / Target F5 status. | | boolean
-`cabin_heaters_start_stop_delay` | Aggregate F5 start / stop delay. | s | ≥ 0
+`cabin_heaters_start_stop_delay` | Aggregate F5 (or F3 in CM) start / stop delay. | s | ≥ 0
 `cabin_heaters_sound_vol(_target)?` | Current / Target F5 sound volume. | | [0, 1]
 `cabinair_Qrate_ghe(_plus_losses)?` | Net / pure GhE temperature increase rate. | °C/s | ≥ 0
-`(env|cabin)_dew_point` | A rough estimate of the cabin's / environment's dew point, employed by the WME. | °C |
-`env_rel_humidity` | A rough estimate of the environment's relative humidity. | °C |
-`cabin_window_(int|ext)_misting(_target)?` | Current / Target WME degree on the inside / outside. | | [0, 1]
+`(env|cabin)_dew_point` | A rough estimate of the environment's / cabin's dew point, relied upon by the WME's implementation. | °C |
+`env_rel_humidity` | A rough estimate of the environment's relative humidity. | °C | (0, 1)
+`cabin_window_(int|ext)_misting(_target)?` | Current / Target WME degree on the outside / inside. | | [0, 1]
 
 #### Constants of potential interest
 
@@ -142,10 +142,10 @@ The following constants are among the most significant; several more are availab
 Constant | Purpose | Unit | (Recommended) Values
 -------- | ------- | ---- | --------------------
 `cabinair_V` | The cabin's air's volume; *every* function's but *F4*'s effectiveness is *inversely proportional* to this value.| m<sup>3</sup> | > 0
-`cabinair_A_(driver|passenger)_ac` | F1 / F2 area of air exchange. | m<sup>2</sup> | > 0
+`cabinair_A_(driver|passenger)_ac` | F1's / F2's area of air exchange. | m<sup>2</sup> | > 0
 `driver_ac_min_selectable_t` | A2's minimum temperature setting. | °C | > 0
 `driver_ac_min_max_selectable_t_interval` | A2's minimum - maximum temperature setting interval. | °C | > 0
-`ac_cooling_cabin_t_min` | No cooling will take place by F1 (in AM) / F2 if the cabin is *cooler* than that. | °C | 
+`ac_cooling_cabin_t_min` | No cooling will take place by F1 (in AM) / F2 if the cabin is *colder* than that. | °C | 
 `ac_cooling_output_t_min` | Minimum output temperature the A/C unit can attain. | °C |
 `ac_cooling_loss_per_degree` | Efficiency drop of the A/C unit per degree of F1's (in AM) / F2's target output temperature's departure from current environment (A4 in FM) or cabin (A4 in RM) temperature in a *cooling* context. | | (0, 1)
 `ac_heating_cabin_t_max` | No heating will take place by F1 (in AM) / F2 if the cabin is *warmer* than that. | °C |
@@ -163,17 +163,17 @@ Constant | Purpose | Unit | (Recommended) Values
 `humidification_effectiveness` | F3 in AM will increase the cabin's *relative* humidify at this *ideal* rate. | | (0, 1)
 `heizung_Qrate_auxheat` | Rate at which F4 heats the engine. | J/s | > 0
 `auxheat_engine_t_max` | F4 will stop heating the engine once the latter's temperature exceeds this value. | °C | > 0
-`cabinair_A_cabin_heater` | | m<sup>2</sup> | > 0
-`cabin_heater_cabin_t_max` | | °C | > 0
-`cabin_heater_engine_t_min` | | °C | > 0
-`number_of_cabin_heaters` | | | integer > 0
-`cabin_heater_turbo_mode_env_t_max` | | °C |
-`cabin_heater_turbo_mode_engine_t_max` | | °C | > 0
-`cabin_heater_turbo_mode_effectiveness_increase_factor` | | > 0
-`cabin_heater_effectiveness` | | > 0
-`ghe_t_increase_rate_max` | | > 0
-`ghe_time_max` | | > 0
-`cabin_window_misting_rel_humidity_min` | | (0, 1)
+`cabinair_A_cabin_heater` | F5's area of air exchange. | m<sup>2</sup> | > 0
+`cabin_heater_cabin_t_max` | No heating will take place by F5 (or F3 in CM) if the cabin is warmer than that. | °C | > 0
+`cabin_heater_engine_t_min` | F5 (or F3 in CM) will refuse to start unless the engine is warmer than that. | °C | > 0
+`number_of_cabin_heaters` | Multiplied by `cabinair_A_cabin_heater` to produce the overall area. | | integer > 0
+`cabin_heater_turbo_mode_env_t_max` | F5 (or F3 in CM) turbo profile environmental temperature precondition. | °C |
+`cabin_heater_turbo_mode_engine_t_max` | F5 (or F3 in CM) turbo profile environmental temperature precondition. | °C | > 0
+`cabin_heater_turbo_mode_effectiveness_increase_factor` | Multiplied by `cabinair_A_cabin_heater` to artificially decrease (when < 0) or increase (when > 0) the function's effectiveness, without affecting its output temperature.  | > 0
+`cabin_heater_effectiveness` | Same as above, but used regardless of turbo profile. | > 0
+`ghe_t_increase_rate_max` | Maximum (pure) GhE-induced cabin temperature increase rate. | °C/s | > 0
+`ghe_time_max` | Maximum time period throughout which `cabinair_Qrate_ghe` will apply. The overall GhE heating effect thus is `cabinair_Qrate_ghe` * `ghe_time_max` | > 0
+`cabin_window_misting_rel_humidity_min` | WME relative environment / cabin humidity precondition. | (0, 1)
 
 #### Macros of potential interest
 
@@ -181,7 +181,7 @@ Whether you have found yourself in a dead-end, due to none of the exposed consta
 
 Macro | Purpose
 ----- | -------
-`cabinair_frame` |
+`cabinair_frame` | The primary macro that calls all others and combines their output.
 `calculate_(driver|passenger)_ac_temps` | Calculates F1's / F2's output temperature.
 `actualize_(driver|passenger)_ac_status` | Activates or deactivates F1 / F2.
 `calculate_(driver|passenger)_ac_air_exchange_volumes` | Calculates F1's / F2's output air / humidity volume.
@@ -192,5 +192,5 @@ Macro | Purpose
 `calculate_cabin_heater_temps` | Calculates F5's output temperature.
 `actualize_cabin_heater_status` | Activates or deactivates F5.
 `actualize_cabin_heater_sound` | Determines the cabin heaters' (thus also F3's, potentially) sound volume.
-`ghe_impact` |
-`calculate_cabin_window_(int|ext)_misting_degree` |
+`ghe_impact` | Calculates GhE's temperature rate.
+`calculate_cabin_window_(int|ext)_misting_degree` | Calculates the degree of window fogging on the inside / outside.
