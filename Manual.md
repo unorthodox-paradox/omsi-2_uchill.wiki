@@ -46,11 +46,9 @@ Function or attribute | Name | Attribute of
 
 #### Miscellaneous functionality
 
-TBD
+This section links to secondary features that do not affect the vehicle's temperature or humidity.
 
-##### Window misting effect
-
-TBD
+##### [Window misting effect](./window-misting-effect)
 
 ### Common use cases
 
