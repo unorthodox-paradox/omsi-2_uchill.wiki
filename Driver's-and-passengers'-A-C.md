@@ -154,3 +154,5 @@ Macro | Purpose
 `calculate_(driver|passenger)_ac_temps` | Calculates the F1's / F2's output temperature.
 `actualize_(driver|passenger)_ac_status` | Activates or deactivates F1 / F2.
 `calculate_(driver|passenger)_ac_air_exchange_volumes` | Calculates F1's / F2's output air / humidity volume.
+`actualize_(driver|passenger|ext)_ac_sound`
+`cabinair_frame`
