@@ -34,12 +34,13 @@ Function or attribute | Name | Attribute of
 *A4* | Air circulation mode | *F1*, *F2*
 *F1* | [Driver's A/C](./Driver's-and-passengers'-A-C) | *F3*<sup>[2](#function-table-remark-2)</sup>
 *F2*<sup>[2](#function-table-remark-2)</sup> | [Passengers' A/C](./Driver's-and-passengers'-A-C) | *F3*<sup>[2](#function-table-remark-2)</sup>
-*F3* | [Humidity management](./Humidity-management) | *F5*
+*F3* | [Humidity management](./Humidity-management) | *F5*<sup>[3](#function-table-remark-3)</sup>
 *F4* | [Auxiliary heating](./Auxiliary-heating) | *F5*
-*F5* | [Cabin heaters](./Cabin-heaters) | *F1*, *F2*<sup>[2](#function-table-remark-2)</sup>
+*F5* | [Cabin heaters](./Cabin-heaters) | *F1*, *F2*<sup>[2](#function-table-remark-2)</sup>, *F4*<sup>[3](#function-table-remark-3)</sup>
 
 <sub><a name="function-table-remark-1">1</a>: Not implemented - does nothing.</sub><br/>
 <sub><a name="function-table-remark-2">2</a>: Only in vehicles having a roof-mounted A/C unit.</sub>
+<sub><a name="function-table-remark-3">3</a>: Only in vehicles without a roof-mounted A/C unit.</sub>
 
 #### Passive functions
 
