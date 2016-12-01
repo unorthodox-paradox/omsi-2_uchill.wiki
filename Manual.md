@@ -22,7 +22,7 @@ A central function-related aspect that the script addresses extensively is the n
 
 The screenshot below summarizes the functions and attributes that are to be discussed in this section; the (regular expression) notation `[FA]\d(\:\s\{F\d(,\sF\d)*\})?` in the bordered boxes enclosing the buttons is to be interpreted as *"the attribute or function identified by this digit acts as an attribute of these functions"*.
 
-![heating-panel](http://i.imgur.com/ikvyusw.png)
+![heating-panel](http://i.imgur.com/mJpNQrm.png)
 
 The next table summarizes the same information, also providing links to each active function's dedicated documentation page (attributes or functions acting as attributes have no pages of their own but are instead covered in the sections of the functions *they act upon*).
 
@@ -36,7 +36,7 @@ Function or attribute | Name | Attribute of
 *F2*<sup>[2](#function-table-remark-2)</sup> | [Passengers' A/C](./Driver's-and-passengers'-A-C) | *F3*<sup>[2](#function-table-remark-2)</sup>
 *F3* | [Humidity management](./Humidity-management) | *F5*<sup>[3](#function-table-remark-3)</sup>
 *F4* | [Auxiliary heating](./Auxiliary-heating) | *F5*
-*F5* | [Cabin heaters](./Cabin-heaters) | *F1*, *F2*<sup>[2](#function-table-remark-2)</sup>, *F4*<sup>[3](#function-table-remark-3)</sup>
+*F5* | [Cabin heaters](./Cabin-heaters) | *F1*, *F2*<sup>[2](#function-table-remark-2)</sup>, *F3*<sup>[3](#function-table-remark-3)</sup>
 
 <sub><a name="function-table-remark-1">1</a>: Not implemented - does nothing.</sub><br/>
 <sub><a name="function-table-remark-2">2</a>: Only in vehicles having a roof-mounted A/C unit.</sub><br/>
