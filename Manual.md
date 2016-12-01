@@ -42,7 +42,7 @@ Function or attribute | Name | Attribute of
 
 #### Passive functions
 
-*Passive functions* are functions that the user has no (direct) control over. While several such functions are implemented by the script, the sole one of them that is worth taking a closer look at for the time being, due to being new to OMSI-land, is that of the [greenhouse effect](./Greenhouse-effect).
+*Passive functions* are functions that the user has no (direct) control over. While several such functions are implemented by the script, the sole one of them that is, due to being somewhat new to OMSI-land, worth taking a closer look at, is that of the [greenhouse effect](./Greenhouse-effect) (abbreviated *GHE* herein).
 
 #### Miscellaneous functionality
 
