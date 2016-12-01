@@ -117,8 +117,6 @@ Variable | Purpose | Unit | Values
 `(driver|passenger)_ac_start_stop_delay` | Aggregate F1 / F2 start / stop delay. | s | ≥ 0
 `(driver|passenger)_ac_running(_target)?` | Current (/ Target) F1 / F2 status. | | -1 = pre-heating/-cooling<br/>0 = stopped or running in maintenance<br/>1 = running normally<br/>2 = running in eco
 `((driver|passenger)_)?ac_(fan|int|ext)_sound_vol(_target)?` | Current (/ Target) F1 / F2 fan or interior A/C sound volume, or volume of sound emitted by roof-mounted A/C unit | | [0, 1]
-`(driver|passenger)_ac_int_sound_vol(_target)?` | Current (/ Target) F1 / F2 interior A/C sound volume. | | [0, 1]
-`ac_ext_sound_vol(_target)?` | Current (/ Target) roof-mounted A/C sound volume. | | [0, 1]
 
 #### Constants of potential interest
 
