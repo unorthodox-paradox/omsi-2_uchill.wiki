@@ -55,4 +55,5 @@ Whether you have found yourself in a situation where none of the exposed constan
 Macro | Purpose
 ----- | -------
 `actualize_auxheat_status` | Activates or deactivates F4.
+`actualize_auxheat_sound` |
 `cabinair_frame` | The section marked as auxheat-relevant towards the macro's end performs the actual engine heating.
