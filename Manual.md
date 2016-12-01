@@ -48,7 +48,7 @@ Function or attribute | Name | Attribute of
 
 This section links to secondary features that do not affect the vehicle's temperature or humidity.
 
-##### [Window misting effect](./window-misting-effect)
+##### [Window misting effect](./window-misting-effect) *(WME)*
 
 ### Common use cases
 
