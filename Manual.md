@@ -173,7 +173,7 @@ Constant | Purpose | Unit | (Recommended) Values
 `cabin_heater_effectiveness` | Same as above, but used regardless of turbo profile. | > 0
 `ghe_t_increase_rate_max` | Maximum (pure) GhE-induced cabin temperature increase rate. | °C/s | > 0
 `ghe_time_max` | Maximum time period throughout which `cabinair_Qrate_ghe` will apply. The overall GhE heating effect thus is `cabinair_Qrate_ghe` * `ghe_time_max` | > 0
-`cabin_window_misting_rel_humidity_min` | WME relative environment / cabin humidity precondition. | (0, 1)
+`cabin_window_misting_rel_humidity_min` | WME relative environment / cabin humidity precondition. | | (0, 1)
 
 #### Macros of potential interest
 
