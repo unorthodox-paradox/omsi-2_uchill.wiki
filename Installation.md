@@ -224,4 +224,4 @@ This falls outside the scope of this discussion—I haven't even tried it myself
 
 1. Create the fog textures to be displayed on the windows' interior and exterior side (if you feel adventurous you could also experiment with frost textures, although some further scripting would be necessary in that case).
 1. Bind the textures to the [misting hooks](/Manual#variables-of-potential-interest) or any other variables being to some extent dependent on the former via the vehicle's model configuration file.
-1. Modify the wiper script so that it handles fog on the (exterior side of the) windshield similarly to the way it handles precipitation; in other words, it should clearing windshield-accumulated mist with the wipers should be made possible.
+1. Modify the wiper script so that it handles fog on (the exterior side of) the windshield similarly to the way it handles precipitation; in other words, clearing windshield-accumulated mist with the wipers should be made possible.
