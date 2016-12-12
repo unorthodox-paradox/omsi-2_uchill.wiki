@@ -1,3 +1,15 @@
+### 1.0.1 (WiP)
+&#160;&#160;&#160;&#160;*12.2016 -*
+
+#### Improvements
+
+* Driver's A/C no longer affects engine temperature unless operating in engine-assisted mode.
+* Intensity of cabin heaters' post-deactivation radiation effect reduced.
+
+#### Miscellaneous
+
+* Moved changelog from script header to this page.
+
 ### 1.0.0
 &#160;&#160;&#160;&#160;*10.2016 - 11.2016*
 
@@ -30,15 +42,3 @@ Partial credit: *M+R*, *Morphi*, for their respective MAN NL/NG, MB O530(G) heat
 * Documented most macros.
 * Removed unused variables and constants.
 * Reformatted script file and replaced all of its tabs with spaces.
-
-### 1.0.1 (WiP)
-&#160;&#160;&#160;&#160;*12.2016 -*
-
-#### Improvements
-
-* Driver's A/C no longer affects engine temperature unless operating in engine-assisted mode.
-* Intensity of cabin heaters' post-deactivation radiation effect reduced.
-
-#### Miscellaneous
-
-* Moved changelog from script header to this page.
