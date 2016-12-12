@@ -1,5 +1,5 @@
 ### 1.0.0
-*10.2016 - 11.2016*
+    *10.2016 - 11.2016*
 
 #### Features
 
@@ -32,7 +32,7 @@ Partial credit: *M+R*, *Morphi*, for their respective MAN NL/NG, MB O530(G) heat
 * Reformatted script file and replaced all of its tabs with spaces.
 
 ### 1.0.1 (WiP)
-*12.2016 -*
+    *12.2016 -*
 
 #### Improvements
 
