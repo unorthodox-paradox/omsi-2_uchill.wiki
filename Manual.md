@@ -115,20 +115,20 @@ Variable | Purpose | Unit | Values
 `cabinair_Vrate_(driver|passenger)_ac(_target)?` | Current / Target F1 / F2 output volume rate. | m<sup>3</sup>/s | ≥ 0
 `cabinair_Vrate_(driver|passenger)_ac_humidity` | Current F1 / F2 humidity-relevant output volume rate. | m<sup>3</sup>/s | ≥ 0
 `cabinair_Qrate_(driver|passenger)_ac` | Current F1 / F2 temperature rate. | °C/s |
-`(driver|passenger)_ac_start_stop_delay` | Aggregate F1 / F2 start / stop delay. | s | ≥ 0
+`(driver|passenger)_ac_start_stop_delay` | Aggregate F1 / F2 start / stop delay. | s | -1 = no state transition pending<br/>≥ 0 otherwise
 `(driver|passenger)_ac_running(_target)?` | Current / Target F1 / F2 status. | | -1 = pre-heating/-cooling<br/>0 = stopped or running in maintenance<br/>1 = running normally<br/>2 = running in eco
 `(((driver|passenger)_ac_(fan|int))|(ac_ext))_sound_vol(_target)?` | Current / Target F1 / F2 fan or interior A/C sound volume, or volume of sound emitted by roof-mounted A/C unit. | | [0, 1]
 `auto_humidity_management` | Whether F3 is active in AM / AS-AP. | |  boolean
 `ac_humidity_management_active` | Whether F3 is active in AM, regardless of the AP in effect. | | boolean
-`auto_humidity_management_start_stop_delay` | Aggregate start / stop delay of F3 in AM. | s | ≥ 0
+`auto_humidity_management_start_stop_delay` | Aggregate start / stop delay of F3 in AM. | s | -1 = no state transition pending<br/>≥ 0 otherwise
 `cabin_heater_dehumidification_active` | Whether F3 is active in CM. | | boolean
 `auxheat_active` | Whether F4 is active. | | boolean
-`auxheat_start_stop_delay` | Aggregate F4 start / stop delay. | s | ≥ 0
+`auxheat_start_stop_delay` | Aggregate F4 start / stop delay. | s | -1 = no state transition pending<br/>≥ 0 otherwise
 `auxheat_sound_vol(_target)?` | Current / Target F4 sound volume. | | [0, 1]
 `cabin_heater_t(_target)?` | Current / Target F5 output temperature. | °C |
 `cabinair_Vrate_cabin_heater(_target)?` | Current / Target F5 output volume. | m<sup>3</sup>/s | ≥ 0
 `cabin_heaters_running(_target)?` | Current / Target F5 status. | | boolean
-`cabin_heaters_start_stop_delay` | Aggregate F5 (or F3 in CM) start / stop delay. | s | ≥ 0
+`cabin_heaters_start_stop_delay` | Aggregate F5 (or F3 in CM) start / stop delay. | s | -1 = no state transition pending<br/>≥ 0 otherwise
 `cabin_heaters_sound_vol(_target)?` | Current / Target F5 sound volume. | | [0, 1]
 `cabinair_Qrate_ghe(_plus_losses)?` | Net / pure GhE temperature increase rate. | °C/s | ≥ 0
 `(env|cabin)_dew_point` | A rough estimate of the environment's / cabin's dew point, relied upon by the WME's implementation. | °C |
