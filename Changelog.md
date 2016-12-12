@@ -1,0 +1,44 @@
+### 1.0.0
+* 10.2016 - 11.2016 *
+
+#### Features
+
+* Implemented greenhouse-like effect.
+* Implemented humidity management.
+* Implemented window misting effect (hooks).
+* Added basic auxiliary heating support.<br/>
+Partial credit: *M+R*, *Morphi*, for their respective MAN NL/NG, MB O530(G) heating / cooling scripts.
+* Equipped driver's and passengers' A/C with an eco-heating/-cooling profile.
+
+#### Improvements
+
+* A/C output temperatures, air volume rates and operational preconditions sanitized and refined.<br/>
+Partial credit: *M+R*, *Morphi*, for their respective MAN NL/NG, MB O530(G) heating / cooling scripts.
+* Re-implemented existing sound hooks and added some more.
+* Heating / cooling panel's buttons' LED conditions reworked.
+* Maximum cabin humidity capped to sensible value.
+* Added a pre-heating/-cooling state to driver's and passengers' A/C.
+* Added gradual temperature and volume adjustment support to most functions.
+* Greenhouse effect reworked to accommodate for losses.
+* Air circulation controller's LED now blinks when in the OFF state, i.e., in fresh-air mode, and any A/C-based heating / cooling functions are idle.
+
+#### Miscellaneous
+
+* Debug constants added.
+* Split `cabinair_frame` into several macros.
+* Extracted (almost) all constant literals to const-file.
+* Documented most macros.
+* Removed unused variables and constants.
+* Reformatted script file and replaced all of its tabs with spaces.
+
+### 1.0.1 (WiP)
+* 12.2016 - *
+
+#### Improvements
+
+* Driver's A/C no longer affects engine temperature unless operating in engine-assisted mode.
+* Intensity of cabin heaters' post-deactivation radiation effect reduced.
+
+#### Miscellaneous
+
+* Moved changelog from script header to this page.
