@@ -1,14 +1,33 @@
-### 1.0.1 (WiP)
-&#160;&#160;&#160;&#160;*<sup>12.2016 -</sup>*
+### 1.1.0
+&#160;&#160;&#160;&#160;*<sup>12.2016</sup>*
+
+#### Features
+
+* Introduced a thin integration layer responsible for implementing vehicle-specific integration logic; the main script is now fully vehicle-independent. Added a complementary script providing said layer for *MAN Stadtbusfamilie*
+vehicles.
+
+#### Miscellaneous
+
+* Considerable directory structure changes; the modification is now to reside within the generic `<OMSI>\Scripts` directory, rather than in the `Script` directory of every vehicle that it is integrated with.
+* Project and repository renamed to reflect the fact that the modification no longer specifically targets the *MAN Stadtbusfamilie* add-on.
+
+***
+
+### 1.0.1
+&#160;&#160;&#160;&#160;*<sup>12.2016 (unreleased; changes included in 1.1.0)</sup>*
 
 #### Improvements
 
 * Driver's A/C no longer affects engine temperature unless operating in engine-assisted mode.
-* Intensity of cabin heaters' post-deactivation radiation effect reduced.
+* Intensity of cabin heater post-deactivation radiation effect reduced.
+* Auxheat effectiveness increased.
+* Greenhouse effect intensity reduced.
 
 #### Miscellaneous
 
 * Moved changelog from script header to this page.
+
+***
 
 ### 1.0.0
 &#160;&#160;&#160;&#160;*<sup>10.2016 - 11.2016</sup>*
