@@ -17,7 +17,7 @@ Here's an example of what I would consider to be a proper bug report:
 Needless to say, I will most certainly disregard anything along the lines of:
 >This all sucks and I demand help!
 
-#### May I report issues regarding the wiki pages?
+#### May I report issues regarding the documentation / wiki pages?
 
 Yep, I will enthusiastically accept those! Whatever mistake you spot, be it missing punctuation, erroneous spelling or syntax, or a sentence making no sense at all, please let me know in an [issue](../issues).
 
