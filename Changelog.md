@@ -14,7 +14,7 @@ vehicles.
 * Greenhouse effect changes:
     * Improved solar energy - sun elevation angle curve.
     * Removed (the somewhat erroneous and certainly erroneous) month factor.
-    * Significantly reduced window / door factor.
+    * Significantly reduced velocity and window / door factors.
 
 #### Miscellaneous
 
