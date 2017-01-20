@@ -39,7 +39,7 @@ Feature | Major | Moderate | Have passengers complain when air recirculation is 
 Feature | Moderate | Minor | Add heating / cooling panel night-map.
 Feature[<sup>1</sup>](#to_do_table_remark_1) | Moderate | Minor | Have the VDV display proper icons (e.g. snowflake, sun) pertaining to each function, and only when the function is *actually active*, as per the revised variables.
 Feature | Moderate | Major | Calculate the driver's and passengers' cabins' temperatures individually. Have the driver's and passengers' A/C functions operate based on / affect the former and latter, respectively. Have the VDV display them both.
-Feature | Minor | Moderate | Functions should affect fuel consumption. They should also affect the engine's performance.
+Feature | Minor | Moderate | Functions should consume power and should consequently affect fuel consumption, as well as the engine's performance.
 Code improvement | Minor | Moderate | Improve consistency in variables' and constants' names. Especially the `xxx_min` / `xxx_max` kind of variables / constants should all be either *inclusive* or *non-inclusive*.
 Code improvement | Minor | Major | Many parts of the script could benefit from optimization (more IF-ELSE control flow elements and probably variables -> less code being executed per frame -> slight performance boost (at the cost of having to maintain significantly more code)).
 Bug | Minor | Moderate | The greenhouse effect's use of OMSI's `Envir_Brightness` is to some extent erroneous (see comment in `ghe_impact` macro).
