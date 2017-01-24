@@ -44,8 +44,16 @@ Code improvement | Minor | Moderate | Improve consistency in variables' and cons
 Code improvement | Minor | Major | Many parts of the script could benefit from optimization (more IF-ELSE control flow elements and probably variables -> less code being executed per frame -> slight performance boost (at the cost of having to maintain significantly more code)).
 Bug | Minor | Moderate | The greenhouse effect's use of OMSI's `Envir_Brightness` is to some extent erroneous (see comment in `ghe_impact` macro).
 
-<sub><a name="to_do_table_remark_1">1</a>: Refers to *MAN Stadtbusfamilie* add-on vehicles, which, initially, used to be those which *UCHill* exclusively targeted.</sub>
+<sup><a name="to_do_table_remark_1">1</a>: Refers to *MAN Stadtbusfamilie* add-on vehicles, which, initially, used to be those which *UCHill* exclusively targeted.</sup>
 
 #### Why are you even publishing this crap on GitHub? Creating a repo for a handful of files—that's ridiculous!
 
-Strange as it might sound, in spite of having been a coding enthusiast for a few years, I somehow managed to avoid using GitHub—any kind of source control really—to this day. This repo shall thus serve as my *Hello-GitHub-World*, so to speak. Plus, I happen to favor Markdown over BBCode. :wink: 
+Strange as it might sound, in spite of having been a coding enthusiast for a few years, I somehow managed to avoid using GitHub—any kind of source control really—to this day. This repo shall thus serve as my *Hello-GitHub-World*, so to speak. Plus, I happen to favor Markdown over BBCode. :wink:
+
+#### Couldn't you have come up with a proper name? "UCHill* isn't even a proper acronym!
+
+Indeed, I didn't put much effort into it; after all:
+> There are 2 hard problems in computer science. The naming of things, cache invalidation and off-by-one errors.<br/>
+> —[*<sub>PaulProgrammer @ SO</sub>*](https://stackoverflow.com/users/1168588/paulprogrammer)
+
+Should you have a cool name proposal though, then, by all means, let me know!
