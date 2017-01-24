@@ -3,7 +3,7 @@
 
 #### Features
 
-* Introduced a thin integration layer responsible for implementing vehicle-specific integration logic; the main script is now fully vehicle-independent. Added a complementary script providing said layer for *MAN Stadtbusfamilie*
+* Introduced a thin adapter layer responsible for implementing vehicle-specific integration logic; the main script is now fully vehicle-independent. Added a complementary script providing said layer for *MAN Stadtbusfamilie*
 vehicles.
 
 #### Improvements
@@ -15,6 +15,7 @@ vehicles.
     * Improved insolation calculation.
     * Removed (the somewhat superfluous and certainly erroneous) month and velocity factors.
     * Significantly reduced velocity and window / door factors.
+* The auxheat no longer updates the engine's temperature, as this is normally the job of the engine and/or the adapter script.
 
 #### Miscellaneous
 
