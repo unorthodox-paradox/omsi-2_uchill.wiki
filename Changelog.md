@@ -20,7 +20,7 @@ vehicles.
 #### Miscellaneous
 
 * Created separate "library-like" script for functionality potentially reusable beyond *UCHill*.
-* Considerable changes in directory structure; the modification is now to reside within the generic `<OMSI>\Scripts` directory, rather than in the `Script` directory of every vehicle that it is integrated with.
+* Considerable changes in directory structure; the modification is now to reside within the generic `<OMSI>\Scripts` directory, rather than in the script directory of every host vehicle.
 * Moved *MAN Stadtbusfamilie* integration-specific installation instructions to standalone file.
 * Project and repository renamed to reflect the fact that the modification no longer specifically targets the *MAN Stadtbusfamilie* add-on.
 * Significant documentation restructuring.
