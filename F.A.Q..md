@@ -50,7 +50,7 @@ Bug | Minor | Moderate | The greenhouse effect's use of OMSI's `Envir_Brightness
 
 Strange as it might sound, in spite of having been a coding enthusiast for a few years, I somehow managed to avoid using GitHub—any kind of source control really—to this day. This repo shall thus serve as my *Hello-GitHub-World*, so to speak. Plus, I happen to favor Markdown over BBCode. :wink:
 
-#### Couldn't you have come up with a proper name? "UCHill* isn't even a proper acronym!
+#### Couldn't you have come up with a proper name? "UCHill" isn't even a proper acronym!
 
 Indeed, I didn't put much effort into it; after all:
 > There are 2 hard problems in computer science. The naming of things, cache invalidation and off-by-one errors.<br/>
