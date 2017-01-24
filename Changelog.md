@@ -12,8 +12,8 @@ vehicles.
 * Intensity of cabin heater post-deactivation radiation effect reduced.
 * Auxheat effectiveness increased.
 * Greenhouse effect changes:
-    * Improved solar energy - sun elevation angle curve.
-    * Removed (the somewhat erroneous and certainly erroneous) month factor.
+    * Improved insolation calculation.
+    * Removed (the somewhat superfluous and certainly erroneous) month and velocity factors.
     * Significantly reduced velocity and window / door factors.
 
 #### Miscellaneous
@@ -22,6 +22,8 @@ vehicles.
 * Considerable changes in directory structure; the modification is now to reside within the generic `<OMSI>\Scripts` directory, rather than in the `Script` directory of every vehicle that it is integrated with.
 * Moved *MAN Stadtbusfamilie* integration-specific installation instructions to standalone file.
 * Project and repository renamed to reflect the fact that the modification no longer specifically targets the *MAN Stadtbusfamilie* add-on.
+* Significant documentation restructuring.
+* Names of several variables and constants changed to better reflect their purpose.
 
 ***
 
