@@ -1,6 +1,6 @@
 #### Why aren't you providing complete, ready-to-use `xyz.bus` / `xyz-sound.cfg` files for the vehicles you have already authored an integration for?
 
-While, arguably, doing so would render the installation less tedious, I decided against following that path, primarily in order to facilitate *UCHill*'s maintainability. These files tend to evolve rapidly upstream and I would thus be busy with constantly having to double-check to ensure my versions remain compatible with their upstream counterparts. Furthermore, it is quite a bit of work to get the sound configuration right (and I admittedly suck at it).
+While, arguably, doing so would render the installation less tedious, I decided against following that path, primarily in order to facilitate UCHill's maintainability. These files tend to evolve rapidly upstream and I would thus be busy with constantly having to double-check to ensure my versions remain compatible with their upstream counterparts. Furthermore, it is quite a bit of work to get the sound configuration right (and I admittedly suck at it).
 
 #### May I report bugs? How about constructive criticism?
 
@@ -27,24 +27,7 @@ Yep, I will enthusiastically accept those! Whatever mistake you spot, be it miss
 
 #### Will you further advance the script? Do you have any concrete plans / ideas?
 
-Chances are that I won't—I have already spent way too much time on this. Some of the following items used to be on my to-do list, others are merely a product of daydreaming:
-
-Type | Impact | Effort | Description
----- | ------ | ------ | -----------
-Feature | Major | Minor | Add mist window textures. Make them "wipe-able" on the outside, via the wiper script.
-Feature | Major | Major | Implement truly automatic (klimatronic-like) panel.
-Feature | Major | Major | Simulate errors and error-handling mechanisms.
-Feature[<sup>1</sup>](#to_do_table_remark_1) | Major | Major | Render droplets of excess humidity being discarded from the cabin during dehumidification (the exit "pipe" is typically seen in the rear, close to the exhaust).
-Feature | Major | Moderate | Have passengers complain when air recirculation is used for prolonged periods of time.
-Feature | Moderate | Minor | Add heating / cooling panel night-map.
-Feature[<sup>1</sup>](#to_do_table_remark_1) | Moderate | Minor | Have the VDV display proper icons (e.g. snowflake, sun) pertaining to each function, and only when the function is *actually active*, as per the revised variables.
-Feature | Moderate | Major | Calculate the driver's and passengers' cabins' temperatures individually. Have the driver's and passengers' A/C functions operate based on / affect the former and latter, respectively. Have the VDV display them both.
-Feature | Minor | Moderate | Functions should consume power and, therefore, affect fuel consumption, as well as the engine's performance.
-Code improvement | Minor | Moderate | Improve consistency in variables' and constants' names. Especially the `xxx_min` / `xxx_max` kind of variables / constants should all be either *inclusive* or *non-inclusive*.
-Code improvement | Minor | Major | Many parts of the script could benefit from optimization (more IF-ELSE control flow elements and probably variables -> less code being executed per frame -> slight performance boost (at the cost of having to maintain significantly more code)).
-Bug | Minor | Moderate | The greenhouse effect's use of OMSI's `Envir_Brightness` is to some extent erroneous (see comment in `ghe_impact` macro).
-
-<sup><a name="to_do_table_remark_1">1</a>: Refers to *MAN Stadtbusfamilie* add-on vehicles, which, initially, used to be those which *UCHill* exclusively targeted.</sup>
+[Ideas](https://github.com/unorthodox-paradox/omsi-2_uchill/issues?q=is%3Aopen+is%3Aissue+label%3Aidea) I have plenty, it is time I lack. So chances are that I won't—at least not in the foreseeable future.
 
 #### Why are you even publishing this crap on GitHub? Creating a repo for a handful of files—that's ridiculous!
 
