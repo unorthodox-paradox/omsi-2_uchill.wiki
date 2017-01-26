@@ -16,6 +16,11 @@ vehicles.
     * Removed (the somewhat superfluous and certainly erroneous) month and velocity factors.
     * Significantly reduced velocity and window / door factors.
 * The auxheat no longer updates the engine's temperature, as this is normally the job of the engine and/or the adapter script.
+* A/C-based (de)humidification rates improved.
+
+#### Bug fixes
+
+* [F3 in AM, MS-AP does not stop](https://github.com/unorthodox-paradox/omsi-2_uchill/issues/13)
 
 #### Miscellaneous
 
