@@ -1,3 +1,16 @@
+### 1.1.1
+&#160;&#160;&#160;&#160;*<sup>01.2017</sup>*
+
+#### Bug fixes
+
+* [MAN Stadtbusfamilie integration fails due to unsatisfied variable dependencies in sound file](https://github.com/unorthodox-paradox/omsi-2_uchill/issues/17)
+
+#### Miscellaneous
+
+* Minor documentation typo corrections.
+
+***
+
 ### 1.1.0
 &#160;&#160;&#160;&#160;*<sup>12.2016 - 01.2017</sup>*
 
