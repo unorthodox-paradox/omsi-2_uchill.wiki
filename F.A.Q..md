@@ -6,7 +6,7 @@ While, arguably, doing so would render the installation less tedious, I decided 
 
 Yes you may, although I will probably ignore you. Note that your chances of being heard increase proportionally to the time you have invested into testing the script—of course I cannot ask you to spend weeks like myself, but I would say that an hour of testing would be about the bare acceptable minimum. Above all, however, keep in mind that, for me, the script has reached a *good-enough* point, and frankly that is all that really matters.
 
-For expressing criticism and having discussions about this modification in general, use the OMSI Forum [thread](http://omnibussimulator.de/forum).
+For expressing criticism and generally for having discussions about this modification, use the OMSI Forum [thread](http://www.omnibussimulator.de/forum/index.php?page=Thread&threadID=42426).
 
 For bug reporting use the project's [issue tracker](../issues), bearing the following in mind:
 * State exactly what the problem is. Provide sufficient context too, including which functions you were using, for how long, under what conditions. If you have a workaround in mind or were able to identify the cause, do not hesitate including that information in your report as well.
