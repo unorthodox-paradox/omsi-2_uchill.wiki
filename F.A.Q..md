@@ -1,6 +1,6 @@
 #### Why aren't you providing complete, ready-to-use `xyz.bus` / `xyz-sound.cfg` files for the vehicles you have already authored an integration for?
 
-While, arguably, doing so would render the installation less tedious, I decided against following that path, primarily in order to facilitate UCHill's maintainability. These files tend to evolve rapidly upstream and I would thus be busy with constantly having to double-check to ensure my versions remain compatible with their upstream counterparts. Furthermore, it is quite a bit of work to get the sound configuration right (and I admittedly suck at it).
+While, arguably, doing so would render the installation less tedious, I decided against following that path, primarily in order to facilitate UCHill's maintainability. These files tend to evolve rapidly upstream and I would thus be kept busy with constantly having to double-check that my versions are still compatible with their upstream counterparts. Furthermore, it is quite a bit of work to get the sound configuration right (and I admittedly suck at it).
 
 #### May I report bugs? How about constructive criticism?
 
